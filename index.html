@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fachdidaktik 01 - Organisatorisches und guter Unterricht</title>
+<meta name="claude:search" content="Interaktives eBook für Referendarinnen und Referendare im Fach Chemie am Seminar Heidelberg (Baden-Württemberg). Kapitel zu Organisation, Weg des Referendariats, Tipps für die Schule, gutem Chemieunterricht und dem Bildungsplan, mit Checklisten, Steckbrief, Beobachtungsmatrix, Kompetenzrad und Quiz. Arbeitsblätter, Verlaufsplan und Bildungspläne sind als Seiten eingebunden, und mit einem Stift in mehreren Farben, Textmarker, Lasso und Rückgängig kann man auf allen Seiten schreiben. Gestaltet in Altrosa und Weiß wie ein digitales Kursheft mit Annotationswerkzeug.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1415);--ink:light-dark(#1a1a1a,#f3e9e9);--mut:light-dark(#5c5052,#c9b7b8);--rose:#d59b9d;--rl:light-dark(#f6e8e8,#2c2021);--rm:light-dark(#ebcbcc,#4a3234);--wine:light-dark(#953f48,#eaa6ab);--card:light-dark(#fff,#241b1c);--line:light-dark(#e6d3d4,#3e2e30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em}h2{font-size:clamp(30px,4.5vw,44px);font-weight:800}h3{font-size:21px;margin-top:1.4em}
+a{color:var(--wine)}p,li{max-width:70ch}.mut{color:var(--mut)}
+button,input,textarea,select{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--wine);background:var(--wine);color:light-dark(#fff,#1b1415);font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--wine)}button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+input[type=text],textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.ch{padding:64px 0;border-top:8px solid var(--rose)}.ch.alt{background:var(--rl)}
+.kick{display:inline-block;background:var(--rose);color:#1a1a1a;font-weight:800;padding:2px 12px;border-radius:999px;font-size:14px;margin-bottom:12px}
+.task{background:var(--card);border:2px solid var(--rose);border-radius:14px;padding:20px 22px;margin:24px 0}.task h3{margin-top:0}
+.task .time{font-weight:600;color:var(--wine)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.cardx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.done{margin-top:28px;display:flex;align-items:center;gap:10px;font-weight:600}.done input{width:24px;height:24px;accent-color:var(--wine)}
+[data-ink]{position:relative}
+.inkcv{position:absolute;inset:0;z-index:5;pointer-events:none;touch-action:none}
+body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
+.doc{margin:24px 0}.doc .dh{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;background:var(--rose);color:#1a1a1a;border-radius:12px 12px 0 0;padding:10px 16px;font-weight:600}
+.doc .dh button{min-height:40px;background:#fff;color:#1a1a1a;border-color:#fff;font-size:15px}
+.doc .pages{background:light-dark(#ece3e3,#120d0e);border-radius:0 0 12px 12px;padding:14px;display:grid;gap:14px;justify-items:center}
+.pg{width:100%;max-width:820px;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}.pg.land{max-width:1100px}
+.pg img{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+#top .wrap{display:flex;align-items:center;gap:14px;height:60px}
+#top img{height:38px;background:#fff;border-radius:6px;padding:2px 4px}
+#nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+#nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 12px;border-radius:8px;font-size:15px;white-space:nowrap}
+#nav a.on{background:var(--rose);color:#1a1a1a;font-weight:600}
+#nav a .ok{color:var(--wine);font-weight:800}
+#bar{height:4px;background:var(--wine);width:0}
+</style>
+<header id="top">
+  <div class="wrap"><img src="logo.png" alt="Seminar Heidelberg"><nav id="nav" aria-label="Kapitel"></nav></div>
+  <div id="bar"></div>
+</header>
+
+<style>
+#cover{background:var(--rl);padding:48px 0 56px}
+#cover .wrap{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:center}
+#cover .logo{background:#fff;border-radius:20px;padding:28px;box-shadow:0 10px 40px rgba(150,60,70,.15)}
+#cover .logo img{width:100%;display:block}
+#cover h1{font-size:clamp(38px,5.5vw,56px);font-weight:800;margin:.1em 0 .3em}
+#cover .sub{font-size:20px}
+#toc{list-style:none;padding:0;margin:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+#toc a{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);padding:10px 14px;border-radius:10px;border:1px solid var(--line)}
+#toc b{background:var(--rose);color:#1a1a1a;border-radius:6px;width:30px;text-align:center;flex:none}
+#toc .ok{margin-left:auto;color:var(--wine);font-weight:800}
+</style>
+<section id="start">
+<div id="cover"><div class="wrap" data-ink="ch-start">
+  <div class="logo"><img src="logo.png" alt="Logo: Seminar für Ausbildung und Fortbildung der Lehrkräfte Heidelberg mit Schloss und Alter Brücke"></div>
+  <div>
+    <span class="kick">Fachdidaktik Chemie · Kurs 2027/28</span>
+    <h1>Fachdidaktik 01 – Organisatorisches und guter Unterricht</h1>
+    <p class="sub">Vorstellung, Organisatorisches, guter Chemieunterricht und der Bildungsplan</p>
+    <p class="mut">Dr. Iris Dörmann, Matthias Gleich und Markus Seitz</p>
+  </div>
+  <div style="grid-column:1/-1"><ol id="toc"></ol>
+  <p class="mut" style="font-size:14px">Ihre Eingaben (Steckbrief, Checklisten, Notizen) bleiben nur in diesem Browser gespeichert.</p></div>
+</div></div>
+</section>
+
+<section id="vorstellung" class="ch">
+<div class="wrap" data-ink="ch-vorstellung">
+  <span class="kick">Kapitel 1</span>
+  <h2>Wer wir sind – und wer Sie sind</h2>
+  <div class="grid">
+    <div class="cardx"><h3 style="margin-top:0">Markus Seitz</h3><p>Studium an der Universität Karlsruhe (TH)<br>Chemie und Physik am Liselotte-Gymnasium Mannheim</p><p>Mail: <a href="mailto:markus.seitz@gym-hd.seminar-bw.de">markus.seitz@gym-hd.seminar-bw.de</a></p></div>
+    <div class="cardx"><h3 style="margin-top:0">Dr. Iris Dörmann</h3><p>Studium an der Universität Heidelberg<br>Chemie und Mathematik am Friedrich-Ebert-Gymnasium Sandhausen</p><p>Mail: <a href="mailto:iris.doermann@gym-hd.seminar-bw.de">iris.doermann@gym-hd.seminar-bw.de</a></p></div>
+  </div>
+  <p class="mut">Telefonnummern und Stundenpläne der Ausbildenden erhalten Sie in der Sitzung.</p>
+
+  <div class="task">
+    <h3>Partnerinterview: Ihr Steckbrief</h3>
+    <p>Befragen Sie Ihre Partnerin bzw. Ihren Partner und tragen Sie die Angaben ein – direkt mit dem Stift auf dem Arbeitsblatt oder im Eingabeformular darunter. Stellen Sie danach Ihr Gegenüber mit den grau markierten Angaben vor.</p>
+    <div class="doc" data-doc="steckbrief"></div>
+    <details><summary style="cursor:pointer;font-weight:600">Lieber tippen? Steckbrief als Formular</summary>
+    <form id="steck" class="grid" style="gap:12px;margin-top:12px"></form>
+    <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button type="button" id="cpSteck">Steckbrief kopieren</button><span id="cpMsg" class="mut" aria-live="polite"></span></p></details>
+  </div>
+  <label class="done"><input type="checkbox" data-done="vorstellung"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.moodle{display:grid;gap:24px;grid-template-columns:minmax(0,1fr) auto;align-items:start}
+.moodle img{width:180px;background:#fff;padding:8px;border-radius:10px;display:block}
+@media(max-width:640px){.moodle{grid-template-columns:1fr}}
+.rooms{list-style:none;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.rooms li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+</style>
+<section id="organisation" class="ch alt">
+<div class="wrap" data-ink="ch-organisation">
+  <span class="kick">Kapitel 2</span>
+  <h2>Organisatorisches: Kurs, Moodle und Räume</h2>
+  <div class="grid">
+    <div class="cardx"><h3 style="margin-top:0">Kurs</h3><ul>
+      <li>Materialien sind über den Moodle-Kurs <b>Fachdidaktik Chemie</b> zugänglich – Sie sind bereits eingeschrieben.</li>
+      <li><b>DEGINTU:</b> Registrierung über die Bestätigungsmail (Testraum), Anmeldung bis zur nächsten Sitzung.</li>
+      <li>Fachdidaktikveranstaltungen: <b>14:15 – 17:30 Uhr</b></li>
+      <li>Anwesenheitsliste über Moodle</li></ul></div>
+    <div class="cardx moodle"><div><h3 style="margin-top:0">Moodle-Raum</h3><ul>
+      <li>Gemeinsamer Raum für Kurs Gleich und Kurs Seitz</li>
+      <li>Materialien zu den einzelnen Sitzungen („Sitzungsgeflüster“)</li>
+      <li>Anwesenheitsliste zum Selbsteintrag</li>
+      <li>Weiterführende Materialien in Kacheln (Mittelstufe, Oberstufe, Methoden …)</li></ul>
+      <p><a href="https://moodle.seminar-heidelberg.hd.schule-bw.de/course/view.php?id=129">Zum Moodle-Kurs</a></p></div>
+      <img src="qr-moodle.png" alt="QR-Code zum Moodle-Kurs Fachdidaktik Chemie"></div>
+  </div>
+  <h3>Räume am Seminar – zum Abhaken beim Rundgang</h3>
+  <ul class="rooms" id="rooms"></ul>
+  <p class="mut">Türcode für Wieblingen und WLAN-Passwort erhalten Sie in der Sitzung – bitte nicht an Dritte weitergeben.</p>
+  <label class="done"><input type="checkbox" data-done="organisation"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.phase{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.phase button{background:transparent;color:var(--ink);border:2px solid var(--line)}.phase button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#1a1a1a}
+.tl{position:relative;list-style:none;padding:0 0 0 28px;margin:0;border-left:4px solid var(--rose)}
+.tl li{position:relative;margin:0 0 14px}
+.tl li::before{content:"";position:absolute;left:-38px;top:16px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--wine)}
+.tl details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.tl summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;list-style:none}
+.tl summary::-webkit-details-marker{display:none}
+.tl .d{font-weight:800;color:var(--wine);min-width:150px}.tl .t{font-weight:600}
+.tl li.key details{border:2px solid var(--wine)}
+.box{background:var(--wine);color:light-dark(#fff,#1b1415);border-radius:12px;padding:16px 20px;font-weight:600;margin:18px 0}
+.stufen{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:16px 0}
+.stufen div{border-radius:12px;padding:14px 18px;background:var(--rm)}.stufen b{display:block;font-size:20px}
+</style>
+<section id="referendariat" class="ch">
+<div class="wrap" data-ink="ch-referendariat">
+  <span class="kick">Kapitel 3</span>
+  <h2>Der Weg durch das Referendariat 2027/28</h2>
+  <p>Insgesamt <b>30 Sitzungen</b> (Kompaktphase, Kontinuum und Exkursionen) plus eine Sitzung zum Kolloquium Ende April 2027. Tippen Sie eine Station an, um Details zu sehen.</p>
+  <div class="phase" role="group" aria-label="Abschnitt filtern">
+    <button type="button" data-ph="all" aria-pressed="true">Alles</button>
+    <button type="button" data-ph="1" aria-pressed="false">Erster Ausbildungsabschnitt</button>
+    <button type="button" data-ph="2" aria-pressed="false">Zweiter Ausbildungsabschnitt</button>
+  </div>
+  <ol class="tl" id="tl"></ol>
+  <div class="box" id="boxText"></div>
+  <h3>Was zählt als Mittel-, was als Oberstufe?</h3>
+  <div class="stufen"><div><b>Mittelstufe</b>Klassen 8 und 9</div><div><b>Oberstufe</b>Klasse 10, K1 und K2</div></div>
+  <p class="mut">Einer der beiden ersten Unterrichtsbesuche muss in der Oberstufe stattfinden. Der 3. Unterrichtsbesuch um die Herbstferien kann in der Mittel- oder Oberstufe liegen.</p>
+  <label class="done"><input type="checkbox" data-done="referendariat"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.tips{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.tips ul{list-style:none;padding:0;margin:0}
+.tips li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.tips input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--wine)}
+.tips label{cursor:pointer}.tips input:checked+label{color:var(--mut);text-decoration:line-through}
+.meter{height:12px;background:var(--rm);border-radius:6px;overflow:hidden;margin:6px 0 20px}.meter i{display:block;height:100%;background:var(--wine);width:0;transition:width .3s}
+</style>
+<section id="tipps" class="ch alt">
+<div class="wrap" data-ink="ch-tipps">
+  <span class="kick">Kapitel 4</span>
+  <h2>Tipps für den Start an der Schule</h2>
+  <p>Ihre Checkliste für die ersten Wochen: <b id="tipCount">0</b> erledigt.</p>
+  <div class="meter"><i id="tipBar"></i></div>
+  <div class="tips" id="tips"></div>
+  <div class="task" style="margin-top:32px"><h3>Fragen …?</h3><p>Notieren Sie offene Fragen zum Ablauf, die Sie in der nächsten Sitzung klären möchten.</p><textarea id="fragen" rows="4" data-store="fragen" placeholder="Meine Fragen …"></textarea></div>
+  <label class="done"><input type="checkbox" data-done="tipps"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.mx{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:700px){.mx{grid-template-columns:minmax(0,1fr)}}
+.mx button{background:var(--card);color:var(--ink);border:2px solid var(--line);text-align:left;font-weight:600;line-height:1.3;min-height:64px;position:relative;padding-right:40px}
+.mx button.blue{border-left:8px solid light-dark(#2f6b8f,#7fb3d3)}.mx button.red{border-left:8px solid var(--wine)}
+.mx button[aria-pressed=true]{background:var(--rose);color:#1a1a1a;border-color:var(--wine)}
+.mx button span{position:absolute;right:10px;top:10px;background:var(--wine);color:#fff;border-radius:50%;width:24px;height:24px;font-size:13px;display:grid;place-items:center}
+#top5{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+#top5 li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+#top5 .n{background:var(--wine);color:light-dark(#fff,#1b1415);font-weight:800;border-radius:8px;width:36px;height:36px;display:grid;place-items:center}
+#top5 .mv{display:flex;gap:4px}#top5 .mv button{min-width:44px;padding:4px}
+.log{width:100%;border-collapse:collapse}.log th,.log td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.vid{display:grid;place-items:center;text-align:center;min-height:200px;border-radius:14px;background:repeating-linear-gradient(135deg,var(--rm) 0 14px,var(--rl) 14px 28px);padding:20px;font-weight:600}
+</style>
+<section id="unterricht" class="ch">
+<div class="wrap" data-ink="ch-unterricht">
+  <span class="kick">Kapitel 5</span>
+  <h2>Was ist guter Chemieunterricht?</h2>
+  <div class="task">
+    <h3>Einstieg: Diskussion in Gruppen</h3>
+    <ul><li>Sie werden in drei Gruppen eingeteilt und diskutieren die Frage: <b>Was macht guten Chemieunterricht aus?</b></li>
+    <li>Tragen Sie Ihre Ergebnisse in das entsprechende Padlet ein und stellen Sie sie anschließend vor.</li></ul>
+    <p class="time">Zeitvorgabe: 25 Minuten</p>
+    <div class="vid" style="margin:14px 0"><span>Filmausschnitt: Unterrichtsszene aus der Serie „Breaking Bad“ (ca. 1:37 min)<br><span style="font-weight:400">Der Ausschnitt liegt im Moodle-Kurs Fachdidaktik Chemie (Sitzungsgeflüster – FD01).</span><br><a href="https://moodle.seminar-heidelberg.hd.schule-bw.de/course/view.php?id=129" style="display:inline-block;margin-top:10px;background:var(--wine);color:light-dark(#fff,#1b1415);padding:10px 18px;border-radius:10px;text-decoration:none">Film im Moodle-Kurs ansehen</a></span></div>
+    <p class="mut">Beobachten Sie: Was wirkt an diesem Chemieunterricht gelungen, was nicht – und warum?</p>
+    <textarea rows="3" data-store="gut" placeholder="Unsere Gruppe hält für entscheidend …"></textarea>
+  </div>
+
+  <div class="task">
+    <h3>Arbeitsauftrag: Zentrale Aspekte guten Chemieunterrichts</h3>
+    <ol><li>Lesen Sie die 18 Aspekte der Beobachtungsmatrix genau durch.</li>
+    <li>Diskutieren Sie in Ihrer Gruppe, was Sie unter den Schlagworten verstehen.</li>
+    <li>Wählen Sie die fünf für Sie wichtigsten Aspekte aus und bringen Sie sie in eine begründete Reihenfolge.</li>
+    <li>Besprechung der Ergebnisse im Plenum.</li></ol>
+    <p class="time">Zeitvorgabe: ca. 10 + 10 Minuten</p>
+    <p class="mut">Online-Version: <a href="https://allerseitzcreator.github.io/Beobachtungsmatrix/">allerseitzcreator.github.io/Beobachtungsmatrix</a></p>
+  </div>
+
+  <h3>Beobachtungsmatrix – wählen Sie Ihre Top 5</h3>
+  <p class="mut">Blau: Planung und Struktur · Rot: Durchführung und Fachlichkeit</p>
+  <div class="mx" id="mx"></div>
+  <h3>Ihre Rangfolge (<span id="topN">0</span>/5)</h3>
+  <ol id="top5"></ol>
+  <p id="topEmpty" class="mut">Noch nichts gewählt – tippen Sie oben auf einen Aspekt.</p>
+  <p style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" id="cpTop">Rangfolge kopieren</button><button type="button" class="ghost" id="rsTop">Zurücksetzen</button><span id="cpTopMsg" class="mut" aria-live="polite"></span></p>
+  <div class="doc" data-doc="matrix"></div>
+
+  <div class="task">
+    <h3>Arbeitsauftrag zur Videovignette „Einführung chemische Reaktion, Klasse 8“</h3>
+    <ol><li><b>Einzelarbeit:</b> Lesen Sie den tabellarischen Verlaufsplan (unten), notieren Sie, welchen Unterricht Sie erwarten, und beurteilen Sie die Planung.</li>
+    <li><b>Plenum:</b> Sehen Sie sich die Videovignette an. Notieren Sie die Zeitpunkte der Unterrichtssituationen, die aus Ihrer Sicht für die Unterrichtsqualität relevant sind.</li>
+    <li><b>Partnerarbeit:</b> Bewerten Sie die gewählten Situationen (positiv oder negativ) und finden Sie bei negativer Bewertung ein alternatives Vorgehen oder eine alternative Fragestellung.</li></ol>
+    <p class="time">Zeitvorgabe: ca. 30 Minuten · Besprechung im Plenum</p>
+    <div class="doc" data-doc="auftrag"></div>
+    <div class="doc" data-doc="verlauf"></div>
+    <div class="vid">Die Videovignette wird in der Sitzung gezeigt<br>(Moodle – Videovignetten – Einführung chemische Reaktion)</div>
+    <h3>Beobachtungsprotokoll</h3>
+    <form id="logForm" style="display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));align-items:end">
+      <label>Zeit<input type="text" id="lgT" placeholder="mm:ss" inputmode="numeric"></label>
+      <label style="grid-column:span 2">Situation<input type="text" id="lgS" placeholder="Was passiert?"></label>
+      <label>Bewertung<select id="lgB" style="width:100%;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:8px"><option value="+">positiv</option><option value="−">negativ</option></select></label>
+      <label style="grid-column:span 2">Alternative (bei negativ)<input type="text" id="lgA" placeholder="Besser wäre …"></label>
+      <button type="submit">Eintragen</button>
+    </form>
+    <div class="scroll" style="margin-top:14px"><table class="log"><thead><tr><th>Zeit</th><th>Situation</th><th>±</th><th>Alternative</th><th></th></tr></thead><tbody id="logBody"></tbody></table></div>
+    <p style="margin-top:12px"><button type="button" class="ghost" id="cpLog">Protokoll kopieren</button> <span id="cpLogMsg" class="mut" aria-live="polite"></span></p>
+  </div>
+  <label class="done"><input type="checkbox" data-done="unterricht"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.wheel{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center}
+#wheel{width:100%;max-width:460px;display:block;margin:auto}
+#wheel path{cursor:pointer;stroke:var(--bg);stroke-width:2;transition:opacity .2s}#wheel path:hover,#wheel path.on{opacity:.75}
+#wheel text{pointer-events:none;font:600 11px "Noto Sans",sans-serif;fill:#1a1a1a}
+#wInfo{background:var(--card);border:2px solid var(--rose);border-radius:14px;padding:20px;min-height:180px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tabs button{background:transparent;color:var(--ink);border:2px solid var(--line)}.tabs button[aria-selected=true]{background:var(--rose);border-color:var(--rose);color:#1a1a1a}
+#lpBox{background:var(--card);border-radius:14px;border:1px solid var(--line);padding:18px 22px}
+</style>
+<section id="bildungsplan" class="ch alt">
+<div class="wrap" data-ink="ch-bildungsplan">
+  <span class="kick">Kapitel 6</span>
+  <h2>Der Bildungsplan Chemie</h2>
+  <p>Grundlage ist der <b>Bildungsplan 2016 V2</b>. Ab dem Schuljahr 2027/28 gilt in Klasse 8 der neue G9-Bildungsplan <b>V3.0</b> (Fassung vom 08.04.2026). Beide Pläne können Sie hier lesen und mit dem Stift bearbeiten.</p>
+  <style>.bp{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin:20px 0 8px}
+  .bp .cardx{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:start}
+  .bp img{width:110px;border:1px solid var(--line);display:block;background:#fff}
+  .bp h3{margin:0 0 4px;font-size:19px}.bp .jl{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .bp .jl button{min-height:36px;padding:4px 10px;font-size:14px;font-weight:600}
+  @media(max-width:480px){.bp .cardx{grid-template-columns:1fr}}</style>
+  <div class="bp" id="bpCards"></div>
+  <h3>Kompetenz-Übersicht</h3>
+  <p class="mut">Tippen Sie auf einen Bereich des Rades – innen die Kompetenzarten, in der Mitte die Bereiche, außen die Teilbereiche.</p>
+  <div class="wheel"><svg id="wheel" viewBox="-210 -210 420 420" role="img" aria-label="Kompetenzrad Chemie"></svg><div id="wInfo" aria-live="polite"></div></div>
+
+  <h3>Umsetzung der Leitperspektiven im Chemieunterricht</h3>
+  <div class="tabs" role="tablist" id="lpTabs"></div>
+  <div id="lpBox" role="tabpanel"></div>
+  <label class="done"><input type="checkbox" data-done="bildungsplan"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.stage{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+@media(max-width:700px){.stage{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);justify-self:center}}
+.blk{border-radius:12px;padding:16px 18px;transition:opacity .4s,transform .4s}.blk.hid{opacity:.12;transform:scale(.97)}
+.kc{background:light-dark(#fbe3cf,#4a3020);border:2px solid #e9893a}.kc h4,.sv h4,.fs h4{margin:0 0 6px;font-size:18px}
+.sv{background:light-dark(#dbeef5,#1f3540);border:2px solid #3f8fb1;margin-top:12px}
+.fs{background:var(--rl);border:2px dashed var(--rose)}
+.cur{background:var(--wine);color:light-dark(#fff,#1b1415);text-align:center;font-weight:800;font-size:20px;padding:28px 16px}
+.share.blk{padding:0}.share{display:flex;height:30px;border-radius:8px;overflow:hidden;font-size:13px;font-weight:600;margin:10px 0}
+.share i{display:grid;place-items:center;font-style:normal;color:#1a1a1a}
+.arrow{font-size:40px;color:var(--wine);text-align:center}
+.lens{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-top:12px}
+.lens details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.lens summary{cursor:pointer;font-weight:600}
+</style>
+<section id="curriculum" class="ch">
+<div class="wrap" data-ink="ch-curriculum">
+  <span class="kick">Kapitel 7</span>
+  <h2>Vom Bildungsplan zum Schulcurriculum</h2>
+  <p>Klicken Sie sich Schritt für Schritt durch, wie aus dem Bildungsplan das Chemiecurriculum Ihrer Schule entsteht.</p>
+  <div class="steps" id="cSteps"></div>
+  <div class="stage">
+    <div>
+      <div class="blk kc" data-s="1"><h4>Kerncurriculum (Bildungsplan)</h4><ul style="margin:0;padding-left:20px"><li>prozessbezogene Kompetenzen</li><li>inhaltsbezogene Kompetenzen</li><li>Leitperspektiven</li><li>Verweise auf andere Fächer</li></ul></div>
+      <div class="blk sv" data-s="2"><h4>Schulische Vorgaben</h4><ul style="margin:0;padding-left:20px"><li>Diagnose</li><li>Differenzierung</li><li>Vertiefung/Erweiterung</li><li>Schulspezifika wie Profil, Leitlinien, Lage, Kooperationen</li></ul></div>
+    </div>
+    <div class="arrow" aria-hidden="true">➜</div>
+    <div>
+      <div class="share blk" data-s="2" aria-label="Anteil der Unterrichtszeit"><i style="width:75%;background:#f3b27a">ca. ¾ Kerncurriculum</i><i style="width:25%;background:#8cc4da">¼</i></div>
+      <div class="blk fs" data-s="3"><h4>Fachschaften legen fest</h4><ul style="margin:0;padding-left:20px"><li>Themenabfolge</li><li>Schwerpunktsetzung: Experimente, Projekte, Exkursionen, Diagnose, Förderung, Enrichment, fächerübergreifendes Arbeiten, Methoden, Differenzierung …</li></ul></div>
+      <div class="blk cur" data-s="4" style="margin-top:12px">Chemiecurriculum der Schule XY</div>
+    </div>
+  </div>
+  <p id="cCap" style="font-weight:600;margin-top:14px" aria-live="polite"></p>
+
+  <h3>Worauf Sie beim Lesen des Bildungsplans achten</h3>
+  <div class="lens" id="lens"></div>
+
+  <h3>Arbeiten mit dem Bildungsplan: So lesen Sie einen Eintrag</h3>
+  <p>Jede inhaltsbezogene Kompetenz ist mit Verweisen versehen. Beispiel aus dem Bereich organische Chemie:</p>
+  <div class="cardx">
+    <p style="margin-top:0"><b>(11)</b> die Oxidation organischer Moleküle mithilfe von Strukturformeln und Reaktionsgleichungen darstellen (Alkanol über Alkanal zur Alkansäure und Alkanol zu Alkanon, Oxidationszahlen)</p>
+    <div id="refs" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+    <p id="refInfo" class="mut" aria-live="polite" style="margin-bottom:0">Tippen Sie auf einen Verweis.</p>
+  </div>
+  <label class="done"><input type="checkbox" data-done="curriculum"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
+.q .opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:10px}
+.q .opts button{background:transparent;color:var(--ink);border:2px solid var(--line);text-align:left;font-weight:400}
+.q .opts button.r{border-color:#2e8b57;background:light-dark(#e3f4ea,#173326)}.q .opts button.w{border-color:var(--wine);background:var(--rl)}
+.q .fb{margin:8px 0 0;font-weight:600}
+</style>
+<section id="abschluss" class="ch alt">
+<div class="wrap" data-ink="ch-abschluss">
+  <span class="kick">Kapitel 8</span>
+  <h2>Hausaufgabe und Selbstcheck</h2>
+  <div class="task">
+    <h3>Arbeitsauftrag / Hausaufgabe</h3>
+    <ol><li>Lesen Sie die inhaltsbezogenen Kompetenzen des Kapitels <b>3.2.1.2 Stoffe und ihre Teilchen</b> im Bildungsplan V2 durch (Einzelarbeit).</li>
+    <li>Ordnen Sie diese Kompetenzen den Jahrgangsstufen 8–10 zu (Partner- oder Gruppenarbeit).</li>
+    <li>Suchen Sie für die inhaltsbezogene Kompetenz <b>3.2.1.2 (3)</b> die entsprechenden prozessbezogenen Kompetenzen heraus und finden Sie jeweils ein geeignetes Beispiel für die Umsetzung im Unterricht.</li>
+    <li>Besprechung im Plenum.</li></ol>
+    <p class="time">Zeitvorgabe: ca. 20 Minuten</p>
+    <p style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" data-open="bp-v2" data-p="11">V2 öffnen: 3.2.1.2 Stoffe und ihre Teilchen</button><button type="button" class="ghost" data-open="bp-v3" data-p="16">Zum Vergleich V3.0: 3.1.2.2</button></p>
+    <textarea rows="5" data-store="ha" placeholder="Meine Zuordnung und Beispiele …"></textarea>
+  </div>
+  <h3>Selbstcheck: <span id="qScore">0</span> von <span id="qMax">0</span> richtig</h3>
+  <div id="quiz"></div>
+  <p><button type="button" class="ghost" id="qReset">Quiz neu starten</button></p>
+  <label class="done"><input type="checkbox" data-done="abschluss"> Kapitel erledigt</label>
+</div>
+</section>
+
+<style>footer{background:var(--rose);color:#1a1a1a;padding:28px 0;font-size:15px}</style>
+<footer><div class="wrap">Seminar für Ausbildung und Fortbildung der Lehrkräfte Heidelberg · Fachdidaktik Chemie · FD01</div></footer>
+
+<style>
+#rd{position:fixed;inset:0;z-index:900;background:light-dark(#e9e1e1,#0f0b0c);display:flex;flex-direction:column}
+#rd[hidden]{display:none}
+#rd .rh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:8px 16px;background:var(--rose);color:#1a1a1a}
+#rd .rh b{flex:1 1 220px;font-size:16px;line-height:1.3}
+#rd .rh input{width:72px;padding:6px 8px;border-radius:8px;border:1px solid #fff;background:#fff;color:#1a1a1a}
+#rd .rh button{min-height:40px;background:#fff;color:#1a1a1a;border-color:#fff}
+#rd .rb{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}
+#rdPg{width:calc(min(100vw - 32px,900px) * var(--z,1));margin:16px auto 140px;display:grid;gap:16px}
+#rdPg .pg{max-width:none}
+#tb{position:fixed;left:8px;right:8px;bottom:10px;margin:0 auto;width:fit-content;z-index:1000;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:calc(100vw - 16px);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#tb .grp{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+#tb button{min-height:40px;padding:4px 10px;font-size:15px}
+#tb .t{background:transparent;color:var(--ink);border-color:var(--line)}#tb .t[aria-pressed=true]{background:var(--wine);color:light-dark(#fff,#1b1415);border-color:var(--wine)}
+#tb .sw{width:34px;height:34px;min-height:34px;padding:0;border-radius:50%;border:3px solid var(--card);outline:2px solid transparent}#tb .sw[aria-pressed=true]{outline-color:var(--wine)}
+#tb .sz{width:40px;padding:0;display:grid;place-items:center;background:transparent;border-color:var(--line)}#tb .sz i{display:block;border-radius:50%;background:var(--ink)}#tb .sz[aria-pressed=true]{border-color:var(--wine);background:var(--rl)}
+#tbT{display:contents}@media(max-width:600px){#tb{gap:5px;padding:6px}#tb button{font-size:14px;padding:2px 8px;min-height:36px}#tb .sw{width:28px;height:28px;min-height:28px}#tb .sz{width:34px}}#tbT[hidden]{display:none}
+body.penmode .inkcv{touch-action:pan-y pinch-zoom}
+.inktxt{position:absolute;z-index:9;min-width:140px;min-height:1.6em;padding:0 2px;margin:0;border:1px dashed var(--wine);background:rgba(255,255,255,.85);font-weight:600;line-height:1.25;resize:both;font-family:"Noto Sans",sans-serif}
+</style>
+<div id="rd" hidden role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <div class="rh"><b id="rdT"></b><label>Seite <input id="rdP" type="number" min="1" inputmode="numeric"></label><span>von <span id="rdN"></span></span><button type="button" id="rdZo" aria-label="Verkleinern">−</button><button type="button" id="rdZi" aria-label="Vergrößern">+</button><button type="button" id="rdX">Schließen</button></div>
+  <div class="rb" id="rdB"><div id="rdPg"></div></div>
+</div>
+<div id="tb" role="toolbar" aria-label="Stift-Werkzeuge">
+  <button type="button" id="tbOn" aria-pressed="false">✎ Schreiben</button>
+  <div id="tbT" hidden>
+    <div class="grp" id="tbTools"></div>
+    <div class="grp" id="tbCols"></div>
+    <div class="grp" id="tbSz"></div>
+    <div class="grp"><button type="button" class="ghost" id="tbU" disabled>Rückgängig</button><button type="button" class="ghost" id="tbR" disabled>Wiederholen</button><button type="button" class="ghost" id="tbDel" hidden>Auswahl löschen</button><button type="button" class="ghost" id="tbClr">Seite leeren</button></div>
+  </div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const K='fd01:';
+const get=(k,d)=>{try{const v=localStorage.getItem(K+k);return v===null?d:JSON.parse(v)}catch(e){return d}};
+const put=(k,v)=>{try{localStorage.setItem(K+k,JSON.stringify(v))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const copy=(txt,el)=>{navigator.clipboard.writeText(txt).then(()=>el.textContent='Kopiert.',()=>el.textContent='Kopieren nicht möglich – bitte markieren und manuell kopieren.')};
+
+/* chapters */
+const CH=[['vorstellung','Vorstellung'],['organisation','Organisatorisches'],['referendariat','Referendariat'],['tipps','Tipps für die Schule'],['unterricht','Guter Unterricht'],['bildungsplan','Bildungsplan'],['curriculum','Curriculum'],['abschluss','Hausaufgabe & Quiz']];
+let done=get('done',{});
+const drawNav=()=>{
+  $('#nav').innerHTML=CH.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}${done[id]?' <span class="ok">✓</span>':''}</a>`).join('');
+  $('#toc').innerHTML=CH.map(([id,t],i)=>`<li><a href="#${id}"><b>${i+1}</b>${t}${done[id]?'<span class="ok">✓ erledigt</span>':''}</a></li>`).join('');
+};
+drawNav();
+$$('[data-done]').forEach(c=>{c.checked=!!done[c.dataset.done];c.onchange=()=>{done[c.dataset.done]=c.checked;put('done',done);drawNav();spy()}});
+const spy=()=>{
+  const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+  let cur='';for(const [id] of CH){const e=document.getElementById(id);if(e.getBoundingClientRect().top<120)cur=id}
+  $$('#nav a').forEach(a=>{const on=a.dataset.id===cur;a.classList.toggle('on',on);if(on&&a.dataset.last!=='1'){}});
+};
+addEventListener('scroll',spy,{passive:true});spy();
+
+/* stored textareas */
+$$('[data-store]').forEach(t=>{t.value=get('t:'+t.dataset.store,'');t.oninput=()=>put('t:'+t.dataset.store,t.value)});
+
+/* Steckbrief */
+const SF=['Vor- und Zuname','Schule / Schulort','Studienort / Fächerkombination','Seminartage','Adresse / Telefonnummer','Über mich / Hobbys','Vorerfahrungen','Ich will Lehrer:in werden, weil …','An Chemie fasziniert mich …'];
+let st=get('steck2',null);
+if(!st){const o=get('steck',{});st={0:o[0]||'',1:o[3]||'',2:[o[1],o[2]].filter(Boolean).join(' / '),5:o[4]||'',6:o[5]||'',7:o[6]||'',8:o[7]||''};put('steck2',st)}
+$('#steck').innerHTML=SF.map((f,i)=>`<label style="${i>4?'grid-column:1/-1':''}">${f}${i>4?`<textarea rows="2" data-i="${i}"></textarea>`:`<input type="text" data-i="${i}">`}</label>`).join('');
+$$('#steck [data-i]').forEach(e=>{e.value=st[e.dataset.i]||'';e.oninput=()=>{st[e.dataset.i]=e.value;put('steck2',st)}});
+$('#cpSteck').onclick=()=>copy(SF.map((f,i)=>f+': '+(st[i]||'')).join('\n'),$('#cpMsg'));
+
+/* Räume */
+const RO=['Aufenthaltsraum / Küche','Toiletten – Tür – Licht','Fahrradständer','Parkplätze','Türcode für Wieblingen (nicht weitergeben!)','WLAN-Zugang (GYM-SOP-HD-Gaeste)','Schutzbrillen'];
+let ro=get('rooms',{});
+$('#rooms').innerHTML=RO.map((r,i)=>`<li><label style="display:flex;gap:10px;cursor:pointer"><input type="checkbox" data-r="${i}" style="width:22px;height:22px;accent-color:var(--wine)">${r}</label></li>`).join('');
+$$('[data-r]').forEach(c=>{c.checked=!!ro[c.dataset.r];c.onchange=()=>{ro[c.dataset.r]=c.checked;put('rooms',ro)}});
+
+/* Timeline */
+const TL=[
+ [1,'Januar 2027','Kompaktphase','Do. 21.01.2027: Vorstellen an der Ausbildungsschule.',1],
+ [1,'ab 01.02.2027','Beginn des Kontinuums','Ausbildungsschule: Schulkunde, Hospitation und eigener Unterricht. Seminar: Fachdidaktik und Pädagogik/Päd. Psychologie bis zu den Sommerferien, Schulrecht (40 Std.) bis Mai/Juni. Exkursion(en): BASF und eventuell Saarstahl oder Alternative.'],
+ [1,'März/April 2027','1. Unterrichtsbesuch','Durch Ausbilderin/Ausbilder. Einer der beiden ersten Unterrichtsbesuche muss in der Oberstufe stattfinden.',1],
+ [1,'Ende April 2027','Sitzung zum Kolloquium','Zusätzlich zu den 30 Sitzungen.'],
+ [1,'Mai/Juni 2027','2. Unterrichtsbesuch','Durch Ausbilderin/Ausbilder. Bei Bili-Ausbildung zusätzlich ein Unterrichtsbesuch im bilingualen Unterricht (Juni/Juli). Eventuell ein dritter zusätzlicher Besuch.',1],
+ [1,'Juni/Juli 2027','Ausbildungsgespräch','Mit Tutorin/Tutor.'],
+ [1,'Anfang Juli 2027','Entscheidung über eigenständigen Unterricht','Danach beginnt der zweite Ausbildungsabschnitt mit eigenverantwortlichem Unterricht.',1],
+ [2,'27.09. – 13.10.2027','Prüfung Schulrecht','Parallel laufen die Veranstaltungen in Fachdidaktik und Pädagogik/Päd. Psychologie weiter.',1],
+ [2,'um die Herbstferien','3. Unterrichtsbesuch','Durch Ausbilderin/Ausbilder, in der Mittel- oder Oberstufe.'],
+ [2,'08.11. – 26.11.2027','ggf. Lehrprobe im 3. Fach oder Bili-Lehrprobe','Gilt nur bei Drittfach bzw. bilingualer Ausbildung.'],
+ [2,'29.11. – 17.12.2027','Lehrprobe 1','Beginn der Lehrprobenphase.',1],
+ [2,'13.01. – 02.02.2028','Lehrprobe 2',''],
+ [2,'10.02. – 23.02.2028 und 09.03. – 15.03.2028','Lehrprobe 3',''],
+ [2,'bis 10.03.2028','Themen für die Kolloquien mitteilen','Schwerpunktthema Pädagogik/Päd. Psychologie und Thema der selbst durchgeführten Unterrichtseinheit für die Kolloquien.',1],
+ [2,'20.03. – 07.04.2028','Lehrprobe 4',''],
+ [2,'05.05.2028','Schriftliche Beurteilung durch die Schulleitung',''],
+ [2,'02. – 12.05.2028','Kolloquien','Pädagogik/Päd. Psychologie und Fachdidaktiken.',1],
+ [2,'Juni/Juli 2028','Bilanzgespräch','Auf Wunsch der Referendarin bzw. des Referendars.']];
+const BOX={1:'Begleiteter Unterricht: insgesamt mindestens 60 gehaltene Stunden unter Berücksichtigung aller Schulstufen – 30 + 30 bei zwei Fächern, 30 + 30 + 25 bei zusätzlichem dritten Fach.',2:'Eigenverantwortlicher Unterricht (Deputat 11 bis 13 Stunden), in jedem Fach mindestens ein kontinuierlicher Lehrauftrag über das gesamte Schuljahr.'};
+const drawTL=ph=>{
+  $('#tl').innerHTML=TL.filter(t=>ph==='all'||String(t[0])===ph).map(t=>`<li class="${t[4]?'key':''}"><details><summary><span class="d">${t[1]}</span><span class="t">${t[2]}</span></summary>${t[3]?`<p style="margin:.6em 0 0">${t[3]}</p>`:'<p class="mut" style="margin:.6em 0 0">Termin laut Ausbildungsverlauf.</p>'}</details></li>`).join('');
+  $('#boxText').innerHTML=ph==='all'?BOX[1]+'<br><br>'+BOX[2]:BOX[ph];
+  $$('.phase button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ph===ph));
+};
+$$('.phase button').forEach(b=>b.onclick=()=>drawTL(b.dataset.ph));drawTL('all');
+
+/* Tipps */
+const TP=[['Der erste Eindruck',['Korrekte Kleidung – heben Sie sich von den Schüler:innen ab','Ausgeschlafen ankommen, Handy-Gebrauch bewusst steuern','Vorstellung findet an einem normalen, oft hektischen Schultag statt – nicht alle Kolleg:innen haben gleich Zeit','Mentor:in kennenlernen, Stundenpläne für Hospitation und Unterricht erstellen und gemeinsame Zeitfenster fest verankern']],
+['Im Kollegium',['Auf Lehrer:innen zugehen: freundlich, höflich, aufgeschlossen, interessiert – fragen, nicht fordern','Mentor:in hilft beim Vorstellen bei Fachlehrer:innen, sonst immer selbst vorstellen','In den ersten zwei Wochen möglichst viel hospitieren: Unterrichtsstile vergleichen, Klassen und Stufen kennenlernen','Erste Termine für den angeleiteten Unterricht vereinbaren']],
+['Organisation',['Stundenplan (mit Mentor:in?) nach Relevanz gestalten, nicht nach Zeitgesichtspunkten','Hohlstunden sinnvoll nutzen: Gespräche, Literatur, Sammlung kennenlernen, aufräumen','Stellvertreter:in (Stundenplan!), Sekretariat und Hausmeister: immer freundlich, nie überheblich','Lehrbücher und digitale Materialien erfragen – Freiexemplare aus der Schulbibliothek, Rabatte bei Verlagen?','Tablet über die Schule? Ausleihe auch über das Seminar möglich']],
+['In den Klassen',['In Klassen vorstellen und ein paar Worte sagen','Bei Stillarbeit und Praktikum mit herumgehen','Möglichst schnell mit eigenem Unterricht beginnen','Rechtzeitig Sitzplan erstellen und Namen lernen','Abseits der Schüler:innen sitzen, aber auch mal vorne (Lehrerperspektive)','Fragen zum Stundenverlauf notieren – nicht als Kritik','Bei Erstellung und Korrektur von Klassenarbeiten mitwirken']]];
+let tp=get('tips',{});const tN=TP.reduce((a,g)=>a+g[1].length,0);
+$('#tips').innerHTML=TP.map((g,gi)=>`<div class="cardx"><h3 style="margin-top:0">${g[0]}</h3><ul>${g[1].map((t,i)=>`<li><input type="checkbox" id="tp${gi}-${i}" data-t="${gi}-${i}"><label for="tp${gi}-${i}">${t}</label></li>`).join('')}</ul></div>`).join('');
+const tCount=()=>{const n=Object.values(tp).filter(Boolean).length;$('#tipCount').textContent=n+' von '+tN;$('#tipBar').style.width=(n/tN*100)+'%'};
+$$('[data-t]').forEach(c=>{c.checked=!!tp[c.dataset.t];c.onchange=()=>{tp[c.dataset.t]=c.checked;put('tips',tp);tCount()}});tCount();
+
+/* Matrix */
+const MX=[['Klarheit der Unterrichtsziele mit Bezug zum Bildungsplan','blue'],['Klassenführung und Lehrerpersönlichkeit','red'],['Versuchsdurchführung (Souveränität, Anschaulichkeit, Auswertung)','red'],
+['Strukturierung (roter Faden) und Phasierung mit organischen Übergängen','blue'],['Korrekte Verwendung der Fachsprache','red'],['Beachtung der Sicherheitsrichtlinien','red'],
+['Realistische zeitliche Planung','blue'],['Fachliche Richtigkeit der vermittelten Inhalte','red'],['Übersichtlich gestaltete Ergebnissicherung','red'],
+['Problematisierung – Alltagsbezug','blue'],['Aktivierende Frage- und Impulstechnik','red'],['Einsatz kognitiv aktivierender Unterrichtsmaterialien','red'],
+['Didaktisch begründete Versuchsauswahl (LV/SV)','blue'],['Konstruktive Unterstützung und Fehlerkultur','red'],['Sinnvolle Verwendung von Modellen','red'],
+['Berücksichtigung des Wissensstands der Lerngruppe (didaktische Reduktion)','blue'],['Erreichen der Unterrichtsziele','red'],['Differenzierungsmaßnahmen und Diagnose','red']];
+let top=get('top',[]),why=get('why',{});
+const drawMx=()=>{
+  $('#mx').innerHTML=MX.map((m,i)=>{const p=top.indexOf(i);return `<button type="button" class="${m[1]}" data-m="${i}" aria-pressed="${p>-1}">${m[0]}${p>-1?`<span>${p+1}</span>`:''}</button>`}).join('');
+  $$('[data-m]').forEach(b=>b.onclick=()=>{const i=+b.dataset.m,p=top.indexOf(i);if(p>-1)top.splice(p,1);else if(top.length<5)top.push(i);else{$('#cpTopMsg').textContent='Schon fünf gewählt – erst einen entfernen.';return}$('#cpTopMsg').textContent='';put('top',top);drawMx()});
+  $('#topN').textContent=top.length;$('#topEmpty').hidden=top.length>0;
+  $('#top5').innerHTML=top.map((i,p)=>`<li><span class="n">${p+1}</span><div><b>${MX[i][0]}</b><input type="text" data-w="${i}" placeholder="Begründung …" style="margin-top:6px"></div><div class="mv"><button type="button" class="ghost" data-u="${p}" aria-label="nach oben" ${p?'':'disabled'}>▲</button><button type="button" class="ghost" data-d="${p}" aria-label="nach unten" ${p<top.length-1?'':'disabled'}>▼</button></div></li>`).join('');
+  $$('[data-w]').forEach(e=>{e.value=why[e.dataset.w]||'';e.oninput=()=>{why[e.dataset.w]=e.value;put('why',why)}});
+  const sw=(a,b)=>{[top[a],top[b]]=[top[b],top[a]];put('top',top);drawMx()};
+  $$('[data-u]').forEach(b=>b.onclick=()=>sw(+b.dataset.u,+b.dataset.u-1));
+  $$('[data-d]').forEach(b=>b.onclick=()=>sw(+b.dataset.d,+b.dataset.d+1));
+};
+drawMx();
+$('#cpTop').onclick=()=>copy(top.map((i,p)=>`${p+1}. ${MX[i][0]}${why[i]?' – '+why[i]:''}`).join('\n')||'(keine Auswahl)',$('#cpTopMsg'));
+$('#rsTop').onclick=()=>{top=[];put('top',top);drawMx()};
+
+/* Log */
+let log=get('log',[]);
+const drawLog=()=>{$('#logBody').innerHTML=log.length?log.map((r,i)=>`<tr><td>${esc(r.t)}</td><td>${esc(r.s)}</td><td style="font-weight:800;color:${r.b==='+'?'#2e8b57':'var(--wine)'}">${r.b}</td><td>${esc(r.a)}</td><td><button type="button" class="ghost" data-x="${i}" aria-label="Eintrag löschen" style="padding:4px 10px">✕</button></td></tr>`).join(''):'<tr><td colspan="5" class="mut">Noch keine Einträge.</td></tr>';
+  $$('[data-x]').forEach(b=>b.onclick=()=>{log.splice(+b.dataset.x,1);put('log',log);drawLog()})};
+$('#logForm').onsubmit=e=>{e.preventDefault();const s=$('#lgS').value.trim();if(!s)return;log.push({t:$('#lgT').value.trim(),s,b:$('#lgB').value,a:$('#lgA').value.trim()});log.sort((x,y)=>x.t.localeCompare(y.t,'de',{numeric:true}));put('log',log);['#lgT','#lgS','#lgA'].forEach(k=>$(k).value='');drawLog();$('#lgT').focus()};
+$('#cpLog').onclick=()=>copy(log.map(r=>`${r.t}\t${r.b}\t${r.s}${r.a?'\t→ '+r.a:''}`).join('\n')||'(leer)',$('#cpLogMsg'));
+drawLog();
+
+/* Wheel */
+const W=[
+ ['in',180,360,'#c8212b','Inhaltsbezogene Kompetenzen','Beschreiben, welche fachlichen Inhalte Schülerinnen und Schüler beherrschen sollen. Sie gliedern sich in zwei Bereiche: „Stoff – Teilchen – Struktur – Eigenschaften“ und „Chemische Reaktion“.'],
+ ['pr',0,180,'#f39200','Prozessbezogene Kompetenzen','Beschreiben, wie Schülerinnen und Schüler fachlich denken und arbeiten. Sie werden immer an Inhalten erworben – beide Kompetenzarten greifen ineinander.']];
+const R=[
+ [180,270,'#e5323b','Stoff – Teilchen – Struktur – Eigenschaften',['Stoffe und ihre Eigenschaften','Stoffe und ihre Teilchen','Bindungs- und Wechselwirkungsmodelle']],
+ [270,360,'#e5323b','Chemische Reaktion',['Qualitative Aspekte chemischer Reaktionen','Quantitative Aspekte chemischer Reaktionen','Energetische Aspekte chemischer Reaktionen']],
+ [105,180,'#f6a800','Erkenntnisgewinnung',['Chemische Fragestellungen erkennen','Experimente planen, durchführen und auswerten','Modelle einsetzen']],
+ [45,105,'#f6a800','Kommunikation',['Fachbezogene Informationen beschaffen und aufbereiten','Informationen weitergeben','Informationen austauschen']],
+ [0,45,'#f6a800','Bewertung',['Nachhaltigkeit und Sicherheit einschätzen','Persönliche und gesellschaftliche Bedeutung beschreiben','Naturwissenschaftliche Aussagen treffen']]];
+const pt=(r,a)=>[(r*Math.cos(a*Math.PI/180)).toFixed(1),(r*Math.sin(a*Math.PI/180)).toFixed(1)];
+const arc=(r1,r2,a1,a2)=>{const l=a2-a1>180?1:0,[x1,y1]=pt(r2,a1),[x2,y2]=pt(r2,a2),[x3,y3]=pt(r1,a2),[x4,y4]=pt(r1,a1);return `M${x1},${y1}A${r2},${r2} 0 ${l} 1 ${x2},${y2}L${x3},${y3}A${r1},${r1} 0 ${l} 0 ${x4},${y4}Z`};
+let svg='';
+R.forEach((r,i)=>{const n=r[4].length,st=(r[1]-r[0])/n;r[4].forEach((s,j)=>{svg+=`<path d="${arc(130,205,r[0]+j*st,r[0]+(j+1)*st)}" fill="${r[2]}" fill-opacity=".35" data-w="o${i}-${j}"/>`})});
+R.forEach((r,i)=>{svg+=`<path d="${arc(80,130,r[0],r[1])}" fill="${r[2]}" data-w="r${i}"/>`;const m=(r[0]+r[1])/2,[x,y]=pt(105,m);svg+=`<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle">${['Stoff – Teilchen','Reaktion','Erkenntnis','Kommunikation','Bewertung'][i]}</text>`});
+W.forEach((w,i)=>{svg+=`<path d="${arc(0.01,80,w[1]+.01,w[2])}" fill="${w[3]}" data-w="w${i}"/>`});
+svg+=`<text x="0" y="-34" text-anchor="middle" style="fill:#fff">Inhaltsbezogene</text><text x="0" y="-20" text-anchor="middle" style="fill:#fff">Kompetenzen</text><text x="0" y="24" text-anchor="middle">Prozessbezogene</text><text x="0" y="38" text-anchor="middle">Kompetenzen</text>`;
+$('#wheel').innerHTML=svg;
+const wInfo=k=>{let h='';
+  if(k[0]==='w'){const w=W[+k[1]];h=`<h3 style="margin-top:0">${w[4]}</h3><p>${w[5]}</p>`}
+  else if(k[0]==='r'){const r=R[+k[1]];h=`<h3 style="margin-top:0">${r[3]}</h3><p>${+k[1]<2?'Inhaltsbezogener':'Prozessbezogener'} Kompetenzbereich mit drei Teilbereichen:</p><ul>${r[4].map(s=>`<li>${s}</li>`).join('')}</ul>`}
+  else{const [i,j]=k.slice(1).split('-').map(Number),r=R[i];h=`<p class="mut" style="margin:0">${r[3]}</p><h3 style="margin-top:.2em">${r[4][j]}</h3><p>Tipp: Suchen Sie im Bildungsplan, an welchen Inhalten dieser Teilbereich ausdrücklich verankert ist.</p>`}
+  $('#wInfo').innerHTML=h;$$('#wheel path').forEach(p=>p.classList.toggle('on',p.dataset.w===k))};
+$$('#wheel path').forEach(p=>p.onclick=()=>wInfo(p.dataset.w));wInfo('w0');
+
+/* Leitperspektiven */
+const LP=[['BNE','Bildung für nachhaltige Entwicklung',['Ressourcenschonender Umgang mit Stoffen','Bereitstellung von Energie']],
+['PG','Prävention und Gesundheitsförderung',['Kenntnisse über das Gefahrenpotenzial von Stoffen','Wissen um die Wirkung von Stoffen auf das Ökosystem']],
+['BO','Berufliche Orientierung',['Vorstellungen von einem Beruf in der chemischen Industrie entwickeln']],
+['MB','Medienbildung',['Einblick in chemische Arbeitsweisen mit digitalen Medien (z. B. Simulationen, Messwerterfassung)']],
+['VB','Verbraucherbildung',['Verantwortungsvolles Konsumverhalten im Alltag','Kritische Auseinandersetzung mit Aussagen in Werbung, Marketing und Produktgestaltung']],
+['BTV','Bildung für Toleranz und Akzeptanz von Vielfalt',['Im Chemieunterricht nur am Rande verankert – überlegen Sie, wo sich Anknüpfungspunkte ergeben.']]];
+$('#lpTabs').innerHTML=LP.map((l,i)=>`<button type="button" role="tab" data-l="${i}">${l[0]}</button>`).join('');
+const lp=i=>{const l=LP[i];$('#lpBox').innerHTML=`<h3 style="margin-top:0">${l[1]} (${l[0]})</h3><ul>${l[2].map(s=>`<li>${s}</li>`).join('')}</ul>`;$$('[data-l]').forEach(b=>b.setAttribute('aria-selected',b.dataset.l==i))};
+$$('[data-l]').forEach(b=>b.onclick=()=>lp(+b.dataset.l));lp(0);
+
+/* Curriculum stepper */
+const CS=['Bildungsplan','Schulische Vorgaben','Fachschaft','Schulcurriculum'];
+const CC=['Der Bildungsplan bildet das Kerncurriculum: Kompetenzen, Leitperspektiven und Fachverweise.','Das Kerncurriculum füllt ca. ¾ der Unterrichtszeit; ca. ¼ bleibt für schulische Vorgaben.','Die Fachschaft entscheidet über Themenabfolge und Schwerpunkte.','Ergebnis: das Chemiecurriculum der Schule.'];
+$('#cSteps').innerHTML=CS.map((c,i)=>`<button type="button" class="ghost" data-c="${i+1}">${i+1}. ${c}</button>`).join('');
+const cs=n=>{$$('.stage .blk').forEach(b=>b.classList.toggle('hid',+b.dataset.s>n));$$('[data-c]').forEach(b=>b.classList.toggle('ghost',+b.dataset.c!==n));$('#cCap').textContent=CC[n-1]};
+$$('[data-c]').forEach(b=>b.onclick=()=>cs(+b.dataset.c));cs(1);
+const LE=[['Inhaltsbezogene Kompetenzen','Was sollen die Schüler:innen am Ende einer Doppelklassenstufe fachlich können? Operatoren wie „beschreiben“ oder „erklären“ zeigen das Anspruchsniveau.'],
+['Bedeutung der Basiskonzepte','Die Basiskonzepte strukturieren die Inhalte und helfen, Wissen über Jahrgänge hinweg zu vernetzen.'],
+['Spiralcurricularer Aufbau','Inhalte werden mehrfach aufgegriffen und auf höherem Niveau vertieft – prüfen Sie, was vorher schon da war.'],
+['Prozessbezogene Kompetenzen','Erkenntnisgewinnung, Kommunikation und Bewertung werden über die Verweise mit konkreten Inhalten verknüpft.'],
+['Kompetenzaufbau','Planen Sie, wie eine Kompetenz Schritt für Schritt über mehrere Stunden und Jahre aufgebaut wird.'],
+['Lesart der Fachverweise','P = prozessbezogene Kompetenz, L = Leitperspektive, F = Verweis auf ein anderes Fach.'],
+['Rahmenbedingungen an der Schule','Profil, Ausstattung, Stundentafel und Kooperationen bestimmen, was vor Ort möglich ist.'],
+['Differenzierung','Das schulische Viertel bietet Raum für Diagnose, Förderung und Vertiefung.']];
+$('#lens').innerHTML=LE.map(l=>`<details><summary>${l[0]}</summary><p style="margin:.5em 0 0">${l[1]}</p></details>`).join('');
+const RF=[['P','2.1 Erkenntnisgewinnung 1, 2, 10','Prozessbezogene Kompetenz: Teilkompetenzen 1, 2 und 10 aus dem Bereich Erkenntnisgewinnung werden an diesem Inhalt gefördert.'],['P','2.2 Kommunikation 4','Prozessbezogene Kompetenz aus dem Bereich Kommunikation, Teilkompetenz 4.'],['P','2.3 Bewertung 1','Prozessbezogene Kompetenz aus dem Bereich Bewertung, Teilkompetenz 1.'],['L','VB Alltagskonsum','Leitperspektive Verbraucherbildung, Bereich Alltagskonsum.']];
+const col={P:'#f39200',L:'#2e8b57',F:'#c8212b'};
+$('#refs').innerHTML=RF.map((r,i)=>`<button type="button" class="ghost" data-rf="${i}" style="color:var(--ink);border-color:${col[r[0]]}"><b style="background:${col[r[0]]};color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">${r[0]}</b>${r[1]}</button>`).join('');
+$$('[data-rf]').forEach(b=>b.onclick=()=>{$('#refInfo').textContent=RF[+b.dataset.rf][2]});
+
+/* Quiz */
+const QZ=[['Wie viele gehaltene Stunden begleiteter Unterricht brauchen Sie bei zwei Fächern mindestens?',['40','60','85'],1,'30 + 30 = 60 Stunden, verteilt auf alle Schulstufen.'],
+['Wo muss einer der beiden ersten Unterrichtsbesuche stattfinden?',['In der Mittelstufe','In der Oberstufe','Im bilingualen Unterricht'],1,'Einer der beiden Besuche im ersten Abschnitt muss in der Oberstufe liegen.'],
+['Zu welcher Stufe zählt Klasse 10?',['Mittelstufe','Oberstufe'],1,'Oberstufe umfasst Klasse 10, K1 und K2.'],
+['Welchen Anteil der Unterrichtszeit deckt das Kerncurriculum ungefähr ab?',['ca. ½','ca. ¾','die gesamte Zeit'],1,'Ca. ¾ – das restliche Viertel füllen schulische Vorgaben.'],
+['Welche drei Bereiche bilden die prozessbezogenen Kompetenzen?',['Erkenntnisgewinnung, Kommunikation, Bewertung','Stoffe, Teilchen, Reaktionen','Planung, Durchführung, Reflexion'],0,'Erkenntnisgewinnung, Kommunikation und Bewertung.'],
+['Was bedeutet ein grünes „L“ im Bildungsplan?',['Lernziel','Leitperspektive','Lehrerversuch'],1,'L verweist auf eine Leitperspektive, z. B. VB oder BNE.'],
+['Wann finden die Kolloquien statt?',['02. – 12. Mai 2028','27.09. – 13.10.2027','im Juli 2028'],0,'Kolloquien: 2. bis 12. Mai 2028.']];
+let qa=get('quiz',{});
+const drawQ=()=>{$('#qMax').textContent=QZ.length;
+  $('#quiz').innerHTML=QZ.map((q,i)=>`<div class="q"><b>${i+1}. ${q[0]}</b><div class="opts">${q[1].map((o,j)=>`<button type="button" data-q="${i}" data-o="${j}" class="${qa[i]!==undefined?(j===q[2]?'r':(j===qa[i]?'w':'')):''}" ${qa[i]!==undefined?'disabled':''}>${o}</button>`).join('')}</div>${qa[i]!==undefined?`<p class="fb">${qa[i]===q[2]?'Richtig.':'Nicht ganz.'} <span style="font-weight:400">${q[3]}</span></p>`:''}</div>`).join('');
+  $('#qScore').textContent=QZ.filter((q,i)=>qa[i]===q[2]).length;
+  $$('[data-q]').forEach(b=>b.onclick=()=>{qa[b.dataset.q]=+b.dataset.o;put('quiz',qa);drawQ()})};
+drawQ();$('#qReset').onclick=()=>{qa={};put('quiz',qa);drawQ()};
+
+/* ---------- Dokumente ---------- */
+const DOC={
+ steckbrief:{t:'Arbeitsblatt Steckbrief',n:1,w:993,h:1404},
+ matrix:{t:'Beobachtungsmatrix',n:2,w:1404,h:992},
+ auftrag:{t:'Arbeitsauftrag Videovignette',n:1,w:992,h:1404},
+ verlauf:{t:'Verlaufsplan Videovignette „Einführung chemische Reaktion“',n:2,w:1404,h:993},
+ 'bp-v2':{t:'Bildungsplan 2016 Chemie V2',n:48,w:993,h:1404,sub:'Fassung vom 25.03.2022, Ausgabe Oberstufe an Gemeinschaftsschulen',jl:[['Inhalt',3],['Prozessbezogene Kompetenzen',6],['3.2.1.1 Stoffe und ihre Eigenschaften',9],['3.2.1.2 Stoffe und ihre Teilchen',11],['3.2.2 Chemische Reaktion',15],['Operatoren',37],['Verweise',39]]},
+ 'bp-v3':{t:'Bildungsplan Gymnasium Chemie V3.0',n:54,w:993,h:1404,sub:'Fassung vom 08.04.2026, ab 2027/28 in Klasse 8',jl:[['Inhalt',3],['Leitperspektiven',5],['Prozessbezogene Kompetenzen',10],['3.1 Klassen 8/9/10',14],['3.1.2.2 Stoffe und ihre Teilchen',16],['3.1.3 Chemische Reaktion',19],['Klasse 11',23],['Operatoren',43],['Verweise',46]]}};
+const src=(k,i)=>`docs/${k}-${i}.jpg`;
+const pageHTML=(k,i)=>{const d=DOC[k];return `<div class="pg${d.w>d.h?' land':''}" data-ink="doc-${k}-${i}" data-pn="${i}"><img src="${src(k,i)}" width="${d.w}" height="${d.h}" loading="lazy" alt="${d.t}, Seite ${i}"></div>`};
+$$('.doc[data-doc]').forEach(el=>{const k=el.dataset.doc,d=DOC[k];el.innerHTML=`<div class="dh"><span>${d.t} · ${d.n} ${d.n>1?'Seiten':'Seite'}</span><button type="button" data-open="${k}" data-p="1">Vollbild</button></div><div class="pages">${Array.from({length:d.n},(_,i)=>pageHTML(k,i+1)).join('')}</div>`});
+$('#bpCards').innerHTML=['bp-v2','bp-v3'].map(k=>{const d=DOC[k];return `<div class="cardx"><img src="${src(k,1)}" alt="" width="110" height="156"><div><h3>${d.t}</h3><p class="mut" style="margin:0;font-size:15px">${d.sub} · ${d.n} Seiten</p><p style="margin:10px 0 0"><button type="button" data-open="${k}" data-p="1">Lesen und bearbeiten</button></p><div class="jl">${d.jl.map(j=>`<button type="button" class="ghost" data-open="${k}" data-p="${j[1]}">${j[0]}</button>`).join('')}</div></div></div>`}).join('');
+
+/* ---------- Lesemodus ---------- */
+let rdK=null,rdZ=1;const ZS=[1,1.5,2,2.5];
+const rdPages=()=>$$('#rdPg .pg');
+const rdGo=n=>{const p=rdPages()[n-1];if(p)p.scrollIntoView({block:'start'})};
+const openDoc=(k,p)=>{rdK=k;const d=DOC[k];$('#rdT').textContent=d.t;$('#rdN').textContent=d.n;$('#rdP').max=d.n;
+  $('#rdPg').innerHTML=Array.from({length:d.n},(_,i)=>pageHTML(k,i+1)).join('');
+  $('#rd').hidden=false;document.body.style.overflow='hidden';
+  rdPages().forEach(e=>io.observe(e));$('#rdP').value=p;requestAnimationFrame(()=>rdGo(p));$('#rdX').focus({preventScroll:true})};
+const closeDoc=()=>{rdPages().forEach(e=>{io.unobserve(e);const b=B.get(e);if(b)detach(b)});$('#rdPg').innerHTML='';$('#rd').hidden=true;document.body.style.overflow='';rdK=null};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-open]');if(t)openDoc(t.dataset.open,+t.dataset.p||1)});
+$('#rdX').onclick=closeDoc;
+$('#rdB').addEventListener('scroll',()=>{if(document.activeElement===$('#rdP'))return;const st=$('#rdB').scrollTop+120;let n=1;rdPages().forEach((p,i)=>{if(p.offsetTop<=st)n=i+1});$('#rdP').value=n},{passive:true});
+$('#rdP').onchange=()=>{const n=Math.min(Math.max(1,+$('#rdP').value||1),DOC[rdK].n);$('#rdP').value=n;rdGo(n)};
+const zoom=d=>{const rb=$('#rdB'),r=rb.scrollTop/(rb.scrollHeight||1);rdZ=ZS[Math.min(ZS.length-1,Math.max(0,ZS.indexOf(rdZ)+d))];$('#rdPg').style.setProperty('--z',rdZ);requestAnimationFrame(()=>rb.scrollTop=r*rb.scrollHeight)};
+$('#rdZi').onclick=()=>zoom(1);$('#rdZo').onclick=()=>zoom(-1);
+
+/* ---------- Stift ---------- */
+const INK={on:false,tool:'pen',c:'#1a1a1a',sz:1,undo:[],redo:[],sel:null,last:null,pen:false,cur:null,er:null,las:null,mv:null,edit:null};
+const COL=[['#1a1a1a','Schwarz'],['#c8212b','Rot'],['#1f5fbf','Blau'],['#2e8b57','Grün'],['#e07b00','Orange'],['#8e44ad','Violett']];
+const SZ={pen:[.0018,.0035,.007],mark:[.012,.02,.03],text:[.014,.02,.03]};
+const TOOLS=[['pen','Stift'],['mark','Marker'],['erase','Radierer'],['lasso','Lasso'],['text','Text']];
+const INKD={},B=new Map();
+const data=id=>INKD[id]||(INKD[id]=get('ink:'+id,[]));
+const saveInk=id=>put('ink:'+id,INKD[id]);
+const uid=()=>Math.random().toString(36).slice(2,10);
+const redrawId=id=>{for(const b of B.values())if(b.id===id)draw(b)};
+const ipt=(b,e)=>{const r=b.cv.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.width]};
+const fsz=(it,u)=>Math.max(11,it.s*u);
+const box=(b,it)=>{const u=b.W;if(it.t==='s'){let a=1e9,c=1e9,d=-1e9,f=-1e9;for(const [x,y] of it.p){a=Math.min(a,x);c=Math.min(c,y);d=Math.max(d,x);f=Math.max(f,y)}const h=it.w/2;return [a-h,c-h,d+h,f+h]}
+  const fs=fsz(it,u),ls=it.v.split('\n');b.ctx.font=`600 ${fs}px "Noto Sans",sans-serif`;const w=Math.max(...ls.map(l=>b.ctx.measureText(l).width));return [it.x,it.y,it.x+w/u,it.y+ls.length*fs*1.25/u]};
+const selBox=b=>{const s=INK.sel;if(!s||s.id!==b.id)return null;let r=null;for(const it of data(b.id))if(s.ids.has(it.id)){const q=box(b,it);r=r?[Math.min(r[0],q[0]),Math.min(r[1],q[1]),Math.max(r[2],q[2]),Math.max(r[3],q[3])]:q}return r};
+const inPoly=(p,P)=>{let c=false;for(let i=0,j=P.length-1;i<P.length;j=i++){const [xi,yi]=P[i],[xj,yj]=P[j];if(((yi>p[1])!==(yj>p[1]))&&(p[0]<(xj-xi)*(p[1]-yi)/(yj-yi)+xi))c=!c}return c};
+const path=(c,p,u,ox,oy)=>{c.beginPath();if(p.length<3){c.moveTo((p[0][0]+ox)*u,(p[0][1]+oy)*u);for(const q of p)c.lineTo((q[0]+ox)*u+.01,(q[1]+oy)*u);return}
+  c.moveTo((p[0][0]+ox)*u,(p[0][1]+oy)*u);for(let i=1;i<p.length-1;i++){const mx=(p[i][0]+p[i+1][0])/2,my=(p[i][1]+p[i+1][1])/2;c.quadraticCurveTo((p[i][0]+ox)*u,(p[i][1]+oy)*u,(mx+ox)*u,(my+oy)*u)}const l=p[p.length-1];c.lineTo((l[0]+ox)*u,(l[1]+oy)*u)};
+const drawIt=(b,it,ox,oy)=>{const c=b.ctx,u=b.W;if(INK.edit&&INK.edit.it===it)return;
+  if(it.t==='s'){c.globalAlpha=it.m?.35:1;c.strokeStyle=it.c;c.lineWidth=Math.max(it.m?6:1.2,it.w*u);c.lineCap='round';c.lineJoin='round';path(c,it.p,u,ox,oy);c.stroke()}
+  else{c.globalAlpha=1;c.fillStyle=it.c;const fs=fsz(it,u);c.font=`600 ${fs}px "Noto Sans",sans-serif`;c.textBaseline='top';it.v.split('\n').forEach((l,i)=>c.fillText(l,(it.x+ox)*u,(it.y+oy)*u+i*fs*1.25))}};
+function draw(b){const c=b.ctx;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,b.cv.width,b.cv.height);c.setTransform(b.k,0,0,b.k,0,0);const u=b.W;
+  const s=INK.sel&&INK.sel.id===b.id?INK.sel:null,mv=INK.mv&&INK.mv.id===b.id?INK.mv:null;
+  for(const it of data(b.id)){const o=s&&mv&&s.ids.has(it.id);drawIt(b,it,o?mv.dx:0,o?mv.dy:0)}
+  if(INK.cur&&INK.cur.id===b.id)drawIt(b,INK.cur.it,0,0);
+  c.globalAlpha=1;c.setLineDash([6,5]);c.lineWidth=1.5;c.strokeStyle='#953f48';
+  if(INK.las&&INK.las.id===b.id){path(c,INK.las.p,u,0,0);c.stroke()}
+  const r=selBox(b);if(r){const dx=mv?mv.dx:0,dy=mv?mv.dy:0;c.strokeRect((r[0]+dx)*u-6,(r[1]+dy)*u-6,(r[2]-r[0])*u+12,(r[3]-r[1])*u+12)}
+  c.setLineDash([])}
+const raf=new Map();const req=b=>{if(raf.has(b))return;raf.set(b,requestAnimationFrame(()=>{raf.delete(b);draw(b)}))};
+const size=b=>{const W=b.el.clientWidth,H=b.el.clientHeight;if(!W||!H)return;let k=Math.min(window.devicePixelRatio||1,2);k=Math.min(k,Math.sqrt(8e6/(W*H)));b.cv.width=Math.round(W*k);b.cv.height=Math.round(H*k);b.k=k;b.W=W;draw(b)};
+function attach(el){if(B.has(el))return;const cv=document.createElement('canvas');cv.className='inkcv';cv.setAttribute('aria-hidden','true');el.appendChild(cv);
+  const b={id:el.dataset.ink,el,cv,ctx:cv.getContext('2d'),k:1,W:1};b.ro=new ResizeObserver(()=>size(b));b.ro.observe(el);B.set(el,b);size(b);
+  cv.addEventListener('pointerdown',e=>down(b,e));cv.addEventListener('pointermove',e=>move(b,e));cv.addEventListener('pointerup',e=>up(b,e));cv.addEventListener('pointercancel',e=>up(b,e))}
+function detach(b){b.ro.disconnect();b.cv.remove();B.delete(b.el)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)attach(e.target);else{const b=B.get(e.target);if(b&&!(INK.sel&&INK.sel.id===b.id)&&!(INK.edit&&INK.edit.b===b))detach(b)}}),{rootMargin:'800px 0px'});
+$$('[data-ink]').forEach(e=>io.observe(e));
+
+const act=a=>{INK.undo.push(a);INK.redo=[];btns()};
+const apply=(a,dir)=>{const L=data(a.id);
+  if(a.t==='add'||a.t==='del'){const add=(a.t==='add')===(dir>0);if(add){for(const it of a.its)if(!L.includes(it))L.push(it)}else{const ids=new Set(a.its.map(i=>i.id));INKD[a.id]=L.filter(i=>!ids.has(i.id))}}
+  else if(a.t==='mv'){for(const it of L)if(a.ids.includes(it.id)){const dx=a.dx*dir,dy=a.dy*dir;if(it.t==='s')it.p=it.p.map(([x,y])=>[x+dx,y+dy]);else{it.x+=dx;it.y+=dy}}}
+  else if(a.t==='ed'){a.it.v=dir>0?a.after:a.before}
+  saveInk(a.id);redrawId(a.id)};
+const undo=()=>{const a=INK.undo.pop();if(!a)return;clearSel();apply(a,-1);INK.redo.push(a);btns()};
+const redo=()=>{const a=INK.redo.pop();if(!a)return;clearSel();apply(a,1);INK.undo.push(a);btns()};
+const btns=()=>{$('#tbU').disabled=!INK.undo.length;$('#tbR').disabled=!INK.redo.length;$('#tbDel').hidden=!INK.sel};
+function clearSel(){if(!INK.sel)return;const id=INK.sel.id;INK.sel=null;redrawId(id);btns()}
+const delSel=()=>{const s=INK.sel;if(!s)return;const its=data(s.id).filter(i=>s.ids.has(i.id));INK.sel=null;const a={t:'del',id:s.id,its};apply(a,1);act(a)};
+
+const eraseAt=(b,p)=>{const L=data(b.id),r=.012,hit=[];for(const it of L){if(it.t==='s'){if(it.p.some(q=>Math.hypot(q[0]-p[0],q[1]-p[1])<r+it.w/2))hit.push(it)}else{const q=box(b,it);if(p[0]>=q[0]&&p[0]<=q[2]&&p[1]>=q[1]&&p[1]<=q[3])hit.push(it)}}
+  if(hit.length){INK.er.rm.push(...hit);INKD[b.id]=L.filter(i=>!hit.includes(i));req(b)}};
+function down(b,e){if(!INK.on||INK.edit)return;
+  if(e.pointerType==='pen'&&!INK.pen){INK.pen=true;document.body.classList.add('penmode')}
+  if(INK.pen&&e.pointerType==='touch')return;
+  e.preventDefault();try{b.cv.setPointerCapture(e.pointerId)}catch(x){}INK.last=b.id;const p=ipt(b,e),T=INK.tool;
+  if(T==='pen'||T==='mark'){clearSel();INK.cur={id:b.id,it:{id:uid(),t:'s',c:INK.c,w:SZ[T][INK.sz],m:T==='mark'?1:0,p:[p]}}}
+  else if(T==='erase'){clearSel();INK.er={id:b.id,rm:[]};eraseAt(b,p)}
+  else if(T==='lasso'){const r=selBox(b);if(r&&p[0]>=r[0]-.01&&p[0]<=r[2]+.01&&p[1]>=r[1]-.01&&p[1]<=r[3]+.01)INK.mv={id:b.id,s:p,dx:0,dy:0};else{clearSel();INK.las={id:b.id,p:[p]}}}
+  else if(T==='text'){clearSel();const hit=data(b.id).find(it=>{if(it.t!=='x')return false;const q=box(b,it);return p[0]>=q[0]&&p[0]<=q[2]&&p[1]>=q[1]&&p[1]<=q[3]});openText(b,p,hit);return}
+  req(b)}
+function move(b,e){const p=()=>ipt(b,e);
+  if(INK.cur&&INK.cur.id===b.id){const q=p(),P=INK.cur.it.p,l=P[P.length-1];if(Math.hypot(q[0]-l[0],q[1]-l[1])>.0012){P.push([+q[0].toFixed(5),+q[1].toFixed(5)]);req(b)}}
+  else if(INK.er&&INK.er.id===b.id)eraseAt(b,p());
+  else if(INK.las&&INK.las.id===b.id){INK.las.p.push(p());req(b)}
+  else if(INK.mv&&INK.mv.id===b.id){const q=p();INK.mv.dx=q[0]-INK.mv.s[0];INK.mv.dy=q[1]-INK.mv.s[1];req(b)}}
+function up(b,e){
+  if(INK.cur&&INK.cur.id===b.id){const it=INK.cur.it;INK.cur=null;data(b.id).push(it);saveInk(b.id);act({t:'add',id:b.id,its:[it]});redrawId(b.id)}
+  else if(INK.er&&INK.er.id===b.id){const rm=INK.er.rm;INK.er=null;if(rm.length){saveInk(b.id);act({t:'del',id:b.id,its:rm});redrawId(b.id)}}
+  else if(INK.las&&INK.las.id===b.id){const P=INK.las.p;INK.las=null;const ids=new Set();
+    if(P.length>2)for(const it of data(b.id)){if(it.t==='s'){const n=it.p.filter(q=>inPoly(q,P)).length;if(n/it.p.length>=.6)ids.add(it.id)}else if(inPoly([it.x,it.y],P))ids.add(it.id)}
+    INK.sel=ids.size?{id:b.id,ids}:null;btns();draw(b)}
+  else if(INK.mv&&INK.mv.id===b.id){const m=INK.mv;INK.mv=null;if(Math.abs(m.dx)+Math.abs(m.dy)>.0005){const a={t:'mv',id:b.id,ids:[...INK.sel.ids],dx:m.dx,dy:m.dy};apply(a,1);act(a)}else draw(b)}}
+function openText(b,p,hit){const u=b.W,it=hit||{id:uid(),t:'x',c:INK.c,s:SZ.text[INK.sz],x:p[0],y:p[1],v:''};const fs=fsz(it,u);
+  const ta=document.createElement('textarea');ta.className='inktxt';ta.value=it.v;ta.rows=Math.max(1,it.v.split('\n').length);
+  Object.assign(ta.style,{left:it.x*u+'px',top:it.y*u+'px',fontSize:fs+'px',color:it.c});b.el.appendChild(ta);INK.edit={b,it,ta};draw(b);ta.focus({preventScroll:true});setTimeout(()=>ta.focus({preventScroll:true}),0);
+  let done=false;const fin=keep=>{if(done)return;done=true;const v=keep?ta.value.replace(/\s+$/,''):it.v;ta.remove();INK.edit=null;
+    if(hit){if(!v){const a={t:'del',id:b.id,its:[it]};apply(a,1);act(a)}else if(v!==it.v){const a={t:'ed',id:b.id,it,before:it.v,after:v};apply(a,1);act(a)}else draw(b)}
+    else if(v){it.v=v;data(b.id).push(it);saveInk(b.id);act({t:'add',id:b.id,its:[it]});redrawId(b.id)}else draw(b)};
+  ta.addEventListener('blur',()=>fin(true));
+  ta.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();ta.blur()}else if(e.key==='Escape'){e.preventDefault();e.stopPropagation();fin(false)}})}
+
+/* Werkzeugleiste */
+$('#tbTools').innerHTML=TOOLS.map(([k,l])=>`<button type="button" class="t" data-tool="${k}" aria-pressed="${k===INK.tool}">${l}</button>`).join('');
+$('#tbCols').innerHTML=COL.map(([c,l])=>`<button type="button" class="sw" data-c="${c}" style="background:${c}" aria-label="${l}" aria-pressed="${c===INK.c}"></button>`).join('');
+$('#tbSz').innerHTML=[6,10,16].map((d,i)=>`<button type="button" class="sz" data-sz="${i}" aria-label="Strichstärke ${i+1}" aria-pressed="${i===INK.sz}"><i style="width:${d}px;height:${d}px"></i></button>`).join('');
+const setOn=on=>{INK.on=on;document.body.classList.toggle('inking',on);$('#tbOn').setAttribute('aria-pressed',on);$('#tbOn').textContent=on?'✎ Fertig':'✎ Schreiben';$('#tbT').hidden=!on;if(!on){clearSel();if(INK.edit)INK.edit.ta.blur()}};
+$('#tbOn').onclick=()=>setOn(!INK.on);
+$$('[data-tool]').forEach(t=>t.onclick=()=>{INK.tool=t.dataset.tool;$$('[data-tool]').forEach(x=>x.setAttribute('aria-pressed',x===t));if(INK.tool!=='lasso')clearSel()});
+$$('[data-c]').forEach(t=>t.onclick=()=>{INK.c=t.dataset.c;$$('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===t));if(INK.tool==='erase'||INK.tool==='lasso')$('[data-tool=pen]').click()});
+$$('[data-sz]').forEach(t=>t.onclick=()=>{INK.sz=+t.dataset.sz;$$('[data-sz]').forEach(x=>x.setAttribute('aria-pressed',x===t))});
+$('#tbU').onclick=undo;$('#tbR').onclick=redo;$('#tbDel').onclick=delSel;
+let clrT=0;$('#tbClr').onclick=()=>{const id=INK.last,bt=$('#tbClr');if(!id||!data(id).length){bt.textContent='Nichts zu leeren';setTimeout(()=>bt.textContent='Seite leeren',1500);return}
+  if(!clrT){bt.textContent='Wirklich leeren?';clrT=setTimeout(()=>{clrT=0;bt.textContent='Seite leeren'},3000);return}
+  clearTimeout(clrT);clrT=0;bt.textContent='Seite leeren';clearSel();const a={t:'del',id,its:[...data(id)]};apply(a,1);act(a)};
+document.addEventListener('keydown',e=>{const tg=e.target.closest&&e.target.closest('input,textarea,select,[contenteditable]');
+  if(e.key==='Escape'&&!$('#rd').hidden&&!tg){closeDoc();return}
+  if(tg)return;const m=e.metaKey||e.ctrlKey;
+  if(m&&e.key.toLowerCase()==='z'){e.preventDefault();e.shiftKey?redo():undo()}else if(m&&e.key.toLowerCase()==='y'){e.preventDefault();redo()}
+  else if((e.key==='Delete'||e.key==='Backspace')&&INK.sel){e.preventDefault();delSel()}});
+
+}
+</script>
+</body>
+</html>
