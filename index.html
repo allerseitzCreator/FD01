@@ -99,7 +99,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
     <form id="steck" class="grid" style="gap:12px;margin-top:12px"></form>
     <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><button type="button" id="cpSteck">Steckbrief kopieren</button><span id="cpMsg" class="mut" aria-live="polite"></span></p></details>
   </div>
-  <label class="done"><input type="checkbox" data-done="vorstellung"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -164,7 +163,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
   <h3>Was zählt als Mittel-, was als Oberstufe?</h3>
   <div class="stufen"><div><b>Mittelstufe</b>Klassen 8 und 9</div><div><b>Oberstufe</b>Klasse 10, K1 und K2</div></div>
   <p class="mut">Einer der beiden ersten Unterrichtsbesuche muss in der Oberstufe stattfinden. Der 3. Unterrichtsbesuch um die Herbstferien kann in der Mittel- oder Oberstufe liegen.</p>
-  <label class="done"><input type="checkbox" data-done="referendariat"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -184,7 +182,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
   <div class="meter"><i id="tipBar"></i></div>
   <div class="tips" id="tips"></div>
   <div class="task" style="margin-top:32px"><h3>Fragen …?</h3><p>Notieren Sie offene Fragen zum Ablauf, die Sie in der nächsten Sitzung klären möchten.</p><textarea id="fragen" rows="4" data-store="fragen" placeholder="Meine Fragen …"></textarea></div>
-  <label class="done"><input type="checkbox" data-done="tipps"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -255,7 +252,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
     <div class="scroll" style="margin-top:14px"><table class="log"><thead><tr><th>Zeit</th><th>Situation</th><th>±</th><th>Alternative</th><th></th></tr></thead><tbody id="logBody"></tbody></table></div>
     <p style="margin-top:12px"><button type="button" class="ghost" id="cpLog">Protokoll kopieren</button> <span id="cpLogMsg" class="mut" aria-live="polite"></span></p>
   </div>
-  <label class="done"><input type="checkbox" data-done="unterricht"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -288,7 +284,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
   <h3>Umsetzung der Leitperspektiven im Chemieunterricht</h3>
   <div class="tabs" role="tablist" id="lpTabs"></div>
   <div id="lpBox" role="tabpanel"></div>
-  <label class="done"><input type="checkbox" data-done="bildungsplan"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -338,7 +333,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
     <div id="refs" style="display:flex;flex-wrap:wrap;gap:8px"></div>
     <p id="refInfo" class="mut" aria-live="polite" style="margin-bottom:0">Tippen Sie auf einen Verweis.</p>
   </div>
-  <label class="done"><input type="checkbox" data-done="curriculum"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -366,7 +360,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
   <h3>Selbstcheck: <span id="qScore">0</span> von <span id="qMax">0</span> richtig</h3>
   <div id="quiz"></div>
   <p><button type="button" class="ghost" id="qReset">Quiz neu starten</button></p>
-  <label class="done"><input type="checkbox" data-done="abschluss"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -420,11 +413,10 @@ const copy=(txt,el)=>{navigator.clipboard.writeText(txt).then(()=>el.textContent
 const CH=[['vorstellung','Vorstellung'],['organisation','Organisatorisches'],['referendariat','Referendariat'],['tipps','Tipps für die Schule'],['unterricht','Guter Unterricht'],['bildungsplan','Bildungsplan'],['curriculum','Curriculum'],['abschluss','Hausaufgabe & Quiz']];
 let done=get('done',{});
 const drawNav=()=>{
-  $('#nav').innerHTML=CH.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}${done[id]?' <span class="ok">✓</span>':''}</a>`).join('');
-  $('#toc').innerHTML=CH.map(([id,t],i)=>`<li><a href="#${id}"><b>${i+1}</b>${t}${done[id]?'<span class="ok">✓ erledigt</span>':''}</a></li>`).join('');
+  $('#nav').innerHTML=CH.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}</a>`).join('');
+  $('#toc').innerHTML=CH.map(([id,t],i)=>`<li><a href="#${id}"><b>${i+1}</b>${t}</a></li>`).join('');
 };
 drawNav();
-$$('[data-done]').forEach(c=>{c.checked=!!done[c.dataset.done];c.onchange=()=>{done[c.dataset.done]=c.checked;put('done',done);drawNav();spy()}});
 const spy=()=>{
   const h=document.documentElement;$('#bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
   let cur='';for(const [id] of CH){const e=document.getElementById(id);if(e.getBoundingClientRect().top<120)cur=id}
