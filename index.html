@@ -128,10 +128,9 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
       <p><a href="https://moodle.seminar-heidelberg.hd.schule-bw.de/course/view.php?id=129">Zum Moodle-Kurs</a></p></div>
       <img src="qr-moodle.png" alt="QR-Code zum Moodle-Kurs Fachdidaktik Chemie"></div>
   </div>
-  <h3>Räume am Seminar – zum Abhaken beim Rundgang</h3>
+  <h3>Räume am Seminar</h3>
   <ul class="rooms" id="rooms"></ul>
   <p class="mut">Türcode für Wieblingen und WLAN-Passwort erhalten Sie in der Sitzung – bitte nicht an Dritte weitergeben.</p>
-  <label class="done"><input type="checkbox" data-done="organisation"> Kapitel erledigt</label>
 </div>
 </section>
 
@@ -446,9 +445,7 @@ $('#cpSteck').onclick=()=>copy(SF.map((f,i)=>f+': '+(st[i]||'')).join('\n'),$('#
 
 /* Räume */
 const RO=['Aufenthaltsraum / Küche','Toiletten – Tür – Licht','Fahrradständer','Parkplätze','Türcode für Wieblingen (nicht weitergeben!)','WLAN-Zugang (GYM-SOP-HD-Gaeste)','Schutzbrillen'];
-let ro=get('rooms',{});
-$('#rooms').innerHTML=RO.map((r,i)=>`<li><label style="display:flex;gap:10px;cursor:pointer"><input type="checkbox" data-r="${i}" style="width:22px;height:22px;accent-color:var(--wine)">${r}</label></li>`).join('');
-$$('[data-r]').forEach(c=>{c.checked=!!ro[c.dataset.r];c.onchange=()=>{ro[c.dataset.r]=c.checked;put('rooms',ro)}});
+$('#rooms').innerHTML=RO.map(r=>`<li>${r}</li>`).join('');
 
 /* Timeline */
 const TL=[
