@@ -11,13 +11,13 @@ Interaktives eBook für die Chemie-Referendarinnen und -Referendare am Seminar f
 5. Guter Chemieunterricht: Beobachtungsmatrix, Videovignette mit Verlaufsplan
 6. Der Bildungsplan Chemie (V2 und V3.0)
 7. Vom Bildungsplan zum Schulcurriculum
-8. Hausaufgabe und Selbstcheck
+8. Hausaufgabe
 
 ## Funktionen
 
 - Arbeitsblätter, Verlaufsplan und Bildungspläne als Seiten eingebunden, mit Vollbild-Lesemodus
 - Stift-Werkzeug zum Schreiben auf allen Seiten: Stift, Textmarker, Radierer, Text, Lasso zum Verschieben, Rückgängig/Wiederholen
-- Checklisten, Steckbrief-Formular, Beobachtungsprotokoll und Quiz
+- Steckbrief-Formular, Beobachtungsmatrix und Beobachtungsprotokoll
 
 Alle Eingaben und Notizen werden nur im Browser des jeweiligen Geräts gespeichert (localStorage).
 

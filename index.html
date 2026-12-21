@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fachdidaktik 01 - Organisatorisches und guter Unterricht</title>
-<meta name="claude:search" content="Interaktives eBook für Referendarinnen und Referendare im Fach Chemie am Seminar Heidelberg (Baden-Württemberg). Kapitel zu Organisation, Weg des Referendariats, Tipps für die Schule, gutem Chemieunterricht und dem Bildungsplan, mit Checklisten, Steckbrief, Beobachtungsmatrix, Kompetenzrad und Quiz. Arbeitsblätter, Verlaufsplan und Bildungspläne sind als Seiten eingebunden, und mit einem Stift in mehreren Farben, Textmarker, Lasso und Rückgängig kann man auf allen Seiten schreiben. Gestaltet in Altrosa und Weiß wie ein digitales Kursheft mit Annotationswerkzeug.">
+<meta name="claude:search" content="Interaktives eBook für Referendarinnen und Referendare im Fach Chemie am Seminar Heidelberg (Baden-Württemberg). Kapitel zu Organisation, Weg des Referendariats, Tipps für die Schule, gutem Chemieunterricht, dem Bildungsplan und einer Hausaufgabe, mit Steckbrief, Beobachtungsmatrix, Beobachtungsprotokoll und Kompetenzrad. Arbeitsblätter, Verlaufsplan und Bildungspläne sind als Seiten eingebunden, auf denen man mit Stift, Textmarker, Lasso und Rückgängig schreiben kann. Gestaltet in Altrosa und Weiß wie ein digitales Kursheft.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -169,17 +169,12 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
 <style>
 .tips{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .tips ul{list-style:none;padding:0;margin:0}
-.tips li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
-.tips input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--wine)}
-.tips label{cursor:pointer}.tips input:checked+label{color:var(--mut);text-decoration:line-through}
-.meter{height:12px;background:var(--rm);border-radius:6px;overflow:hidden;margin:6px 0 20px}.meter i{display:block;height:100%;background:var(--wine);width:0;transition:width .3s}
+.tips li{padding:8px 0;border-bottom:1px solid var(--line)}
 </style>
 <section id="tipps" class="ch alt">
 <div class="wrap" data-ink="ch-tipps">
   <span class="kick">Kapitel 4</span>
   <h2>Tipps für den Start an der Schule</h2>
-  <p>Ihre Checkliste für die ersten Wochen: <b id="tipCount">0</b> erledigt.</p>
-  <div class="meter"><i id="tipBar"></i></div>
   <div class="tips" id="tips"></div>
   <div class="task" style="margin-top:32px"><h3>Fragen …?</h3><p>Notieren Sie offene Fragen zum Ablauf, die Sie in der nächsten Sitzung klären möchten.</p><textarea id="fragen" rows="4" data-store="fragen" placeholder="Meine Fragen …"></textarea></div>
 </div>
@@ -337,16 +332,11 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
 </section>
 
 <style>
-.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px}
-.q .opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));margin-top:10px}
-.q .opts button{background:transparent;color:var(--ink);border:2px solid var(--line);text-align:left;font-weight:400}
-.q .opts button.r{border-color:#2e8b57;background:light-dark(#e3f4ea,#173326)}.q .opts button.w{border-color:var(--wine);background:var(--rl)}
-.q .fb{margin:8px 0 0;font-weight:600}
 </style>
 <section id="abschluss" class="ch alt">
 <div class="wrap" data-ink="ch-abschluss">
   <span class="kick">Kapitel 8</span>
-  <h2>Hausaufgabe und Selbstcheck</h2>
+  <h2>Hausaufgabe</h2>
   <div class="task">
     <h3>Arbeitsauftrag / Hausaufgabe</h3>
     <ol><li>Lesen Sie die inhaltsbezogenen Kompetenzen des Kapitels <b>3.2.1.2 Stoffe und ihre Teilchen</b> im Bildungsplan V2 durch (Einzelarbeit).</li>
@@ -357,9 +347,6 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
     <p style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" data-open="bp-v2" data-p="11">V2 öffnen: 3.2.1.2 Stoffe und ihre Teilchen</button><button type="button" class="ghost" data-open="bp-v3" data-p="16">Zum Vergleich V3.0: 3.1.2.2</button></p>
     <textarea rows="5" data-store="ha" placeholder="Meine Zuordnung und Beispiele …"></textarea>
   </div>
-  <h3>Selbstcheck: <span id="qScore">0</span> von <span id="qMax">0</span> richtig</h3>
-  <div id="quiz"></div>
-  <p><button type="button" class="ghost" id="qReset">Quiz neu starten</button></p>
 </div>
 </section>
 
@@ -410,7 +397,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const copy=(txt,el)=>{navigator.clipboard.writeText(txt).then(()=>el.textContent='Kopiert.',()=>el.textContent='Kopieren nicht möglich – bitte markieren und manuell kopieren.')};
 
 /* chapters */
-const CH=[['vorstellung','Vorstellung'],['organisation','Organisatorisches'],['referendariat','Referendariat'],['tipps','Tipps für die Schule'],['unterricht','Guter Unterricht'],['bildungsplan','Bildungsplan'],['curriculum','Curriculum'],['abschluss','Hausaufgabe & Quiz']];
+const CH=[['vorstellung','Vorstellung'],['organisation','Organisatorisches'],['referendariat','Referendariat'],['tipps','Tipps für die Schule'],['unterricht','Guter Unterricht'],['bildungsplan','Bildungsplan'],['curriculum','Curriculum'],['abschluss','Hausaufgabe']];
 let done=get('done',{});
 const drawNav=()=>{
   $('#nav').innerHTML=CH.map(([id,t])=>`<a href="#${id}" data-id="${id}">${t}</a>`).join('');
@@ -472,10 +459,7 @@ const TP=[['Der erste Eindruck',['Korrekte Kleidung – heben Sie sich von den S
 ['Im Kollegium',['Auf Lehrer:innen zugehen: freundlich, höflich, aufgeschlossen, interessiert – fragen, nicht fordern','Mentor:in hilft beim Vorstellen bei Fachlehrer:innen, sonst immer selbst vorstellen','In den ersten zwei Wochen möglichst viel hospitieren: Unterrichtsstile vergleichen, Klassen und Stufen kennenlernen','Erste Termine für den angeleiteten Unterricht vereinbaren']],
 ['Organisation',['Stundenplan (mit Mentor:in?) nach Relevanz gestalten, nicht nach Zeitgesichtspunkten','Hohlstunden sinnvoll nutzen: Gespräche, Literatur, Sammlung kennenlernen, aufräumen','Stellvertreter:in (Stundenplan!), Sekretariat und Hausmeister: immer freundlich, nie überheblich','Lehrbücher und digitale Materialien erfragen – Freiexemplare aus der Schulbibliothek, Rabatte bei Verlagen?','Tablet über die Schule? Ausleihe auch über das Seminar möglich']],
 ['In den Klassen',['In Klassen vorstellen und ein paar Worte sagen','Bei Stillarbeit und Praktikum mit herumgehen','Möglichst schnell mit eigenem Unterricht beginnen','Rechtzeitig Sitzplan erstellen und Namen lernen','Abseits der Schüler:innen sitzen, aber auch mal vorne (Lehrerperspektive)','Fragen zum Stundenverlauf notieren – nicht als Kritik','Bei Erstellung und Korrektur von Klassenarbeiten mitwirken']]];
-let tp=get('tips',{});const tN=TP.reduce((a,g)=>a+g[1].length,0);
-$('#tips').innerHTML=TP.map((g,gi)=>`<div class="cardx"><h3 style="margin-top:0">${g[0]}</h3><ul>${g[1].map((t,i)=>`<li><input type="checkbox" id="tp${gi}-${i}" data-t="${gi}-${i}"><label for="tp${gi}-${i}">${t}</label></li>`).join('')}</ul></div>`).join('');
-const tCount=()=>{const n=Object.values(tp).filter(Boolean).length;$('#tipCount').textContent=n+' von '+tN;$('#tipBar').style.width=(n/tN*100)+'%'};
-$$('[data-t]').forEach(c=>{c.checked=!!tp[c.dataset.t];c.onchange=()=>{tp[c.dataset.t]=c.checked;put('tips',tp);tCount()}});tCount();
+$('#tips').innerHTML=TP.map(g=>`<div class="cardx"><h3 style="margin-top:0">${g[0]}</h3><ul>${g[1].map(t=>`<li>${t}</li>`).join('')}</ul></div>`).join('');
 
 /* Matrix */
 const MX=[['Klarheit der Unterrichtsziele mit Bezug zum Bildungsplan','blue'],['Klassenführung und Lehrerpersönlichkeit','red'],['Versuchsdurchführung (Souveränität, Anschaulichkeit, Auswertung)','red'],
@@ -563,20 +547,6 @@ const col={P:'#f39200',L:'#2e8b57',F:'#c8212b'};
 $('#refs').innerHTML=RF.map((r,i)=>`<button type="button" class="ghost" data-rf="${i}" style="color:var(--ink);border-color:${col[r[0]]}"><b style="background:${col[r[0]]};color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">${r[0]}</b>${r[1]}</button>`).join('');
 $$('[data-rf]').forEach(b=>b.onclick=()=>{$('#refInfo').textContent=RF[+b.dataset.rf][2]});
 
-/* Quiz */
-const QZ=[['Wie viele gehaltene Stunden begleiteter Unterricht brauchen Sie bei zwei Fächern mindestens?',['40','60','85'],1,'30 + 30 = 60 Stunden, verteilt auf alle Schulstufen.'],
-['Wo muss einer der beiden ersten Unterrichtsbesuche stattfinden?',['In der Mittelstufe','In der Oberstufe','Im bilingualen Unterricht'],1,'Einer der beiden Besuche im ersten Abschnitt muss in der Oberstufe liegen.'],
-['Zu welcher Stufe zählt Klasse 10?',['Mittelstufe','Oberstufe'],1,'Oberstufe umfasst Klasse 10, K1 und K2.'],
-['Welchen Anteil der Unterrichtszeit deckt das Kerncurriculum ungefähr ab?',['ca. ½','ca. ¾','die gesamte Zeit'],1,'Ca. ¾ – das restliche Viertel füllen schulische Vorgaben.'],
-['Welche drei Bereiche bilden die prozessbezogenen Kompetenzen?',['Erkenntnisgewinnung, Kommunikation, Bewertung','Stoffe, Teilchen, Reaktionen','Planung, Durchführung, Reflexion'],0,'Erkenntnisgewinnung, Kommunikation und Bewertung.'],
-['Was bedeutet ein grünes „L“ im Bildungsplan?',['Lernziel','Leitperspektive','Lehrerversuch'],1,'L verweist auf eine Leitperspektive, z. B. VB oder BNE.'],
-['Wann finden die Kolloquien statt?',['02. – 12. Mai 2028','27.09. – 13.10.2027','im Juli 2028'],0,'Kolloquien: 2. bis 12. Mai 2028.']];
-let qa=get('quiz',{});
-const drawQ=()=>{$('#qMax').textContent=QZ.length;
-  $('#quiz').innerHTML=QZ.map((q,i)=>`<div class="q"><b>${i+1}. ${q[0]}</b><div class="opts">${q[1].map((o,j)=>`<button type="button" data-q="${i}" data-o="${j}" class="${qa[i]!==undefined?(j===q[2]?'r':(j===qa[i]?'w':'')):''}" ${qa[i]!==undefined?'disabled':''}>${o}</button>`).join('')}</div>${qa[i]!==undefined?`<p class="fb">${qa[i]===q[2]?'Richtig.':'Nicht ganz.'} <span style="font-weight:400">${q[3]}</span></p>`:''}</div>`).join('');
-  $('#qScore').textContent=QZ.filter((q,i)=>qa[i]===q[2]).length;
-  $$('[data-q]').forEach(b=>b.onclick=()=>{qa[b.dataset.q]=+b.dataset.o;put('quiz',qa);drawQ()})};
-drawQ();$('#qReset').onclick=()=>{qa={};put('quiz',qa);drawQ()};
 
 /* ---------- Dokumente ---------- */
 const DOC={
