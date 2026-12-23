@@ -323,11 +323,16 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
   <div class="lens" id="lens"></div>
 
   <h3>Arbeiten mit dem Bildungsplan: So lesen Sie einen Eintrag</h3>
-  <p>Jede inhaltsbezogene Kompetenz ist mit Verweisen versehen. Beispiel aus dem Bereich organische Chemie:</p>
+  <p>Jede inhaltsbezogene Kompetenz ist mit Verweisen versehen. Beispiel aus dem Bildungsplan V2, 3.2.2.1 Qualitative Aspekte chemischer Reaktionen:</p>
+  <style>#refInfo{margin-top:14px;display:grid;gap:12px}#refInfo .rb{border-left:5px solid var(--c);background:var(--rl);border-radius:8px;padding:12px 16px}
+  #refInfo h4{margin:0 0 6px;font-size:17px}#refInfo .grp{font-size:14px;color:var(--mut);margin:8px 0 2px}#refInfo ol{margin:0;padding-left:0;list-style:none;display:grid;gap:6px}
+  #refInfo li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:6px}#refInfo li b{color:var(--c)}#refs button[aria-pressed=true]{background:var(--rl)}</style>
   <div class="cardx">
     <p style="margin-top:0"><b>(11)</b> die Oxidation organischer Moleküle mithilfe von Strukturformeln und Reaktionsgleichungen darstellen (Alkanol über Alkanal zur Alkansäure und Alkanol zu Alkanon, Oxidationszahlen)</p>
     <div id="refs" style="display:flex;flex-wrap:wrap;gap:8px"></div>
-    <p id="refInfo" class="mut" aria-live="polite" style="margin-bottom:0">Tippen Sie auf einen Verweis.</p>
+    <p class="mut" style="margin:10px 0 0;font-size:15px">Tippen Sie auf einen Verweis – die dahinterstehenden Teilkompetenzen werden einzeln aufgeführt.</p>
+    <div id="refInfo" aria-live="polite"></div>
+    <p style="margin:14px 0 0;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="ghost" id="refAll">Alle Verweise aufklappen</button><button type="button" class="ghost" data-open="bp-v2" data-p="16">Eintrag im Bildungsplan öffnen (S. 16)</button></p>
   </div>
 </div>
 </section>
@@ -544,10 +549,16 @@ const LE=[['Inhaltsbezogene Kompetenzen','Was sollen die Schüler:innen am Ende 
 ['Rahmenbedingungen an der Schule','Profil, Ausstattung, Stundentafel und Kooperationen bestimmen, was vor Ort möglich ist.'],
 ['Differenzierung','Das schulische Viertel bietet Raum für Diagnose, Förderung und Vertiefung.']];
 $('#lens').innerHTML=LE.map(l=>`<details><summary>${l[0]}</summary><p style="margin:.5em 0 0">${l[1]}</p></details>`).join('');
-const RF=[['P','2.1 Erkenntnisgewinnung 1, 2, 10','Prozessbezogene Kompetenz: Teilkompetenzen 1, 2 und 10 aus dem Bereich Erkenntnisgewinnung werden an diesem Inhalt gefördert.'],['P','2.2 Kommunikation 4','Prozessbezogene Kompetenz aus dem Bereich Kommunikation, Teilkompetenz 4.'],['P','2.3 Bewertung 1','Prozessbezogene Kompetenz aus dem Bereich Bewertung, Teilkompetenz 1.'],['L','VB Alltagskonsum','Leitperspektive Verbraucherbildung, Bereich Alltagskonsum.']];
-const col={P:'#f39200',L:'#2e8b57',F:'#c8212b'};
-$('#refs').innerHTML=RF.map((r,i)=>`<button type="button" class="ghost" data-rf="${i}" style="color:var(--ink);border-color:${col[r[0]]}"><b style="background:${col[r[0]]};color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">${r[0]}</b>${r[1]}</button>`).join('');
-$$('[data-rf]').forEach(b=>b.onclick=()=>{$('#refInfo').textContent=RF[+b.dataset.rf][2]});
+const RF=[
+ ['P','2.1 Erkenntnisgewinnung 1, 2, 10','Prozessbezogene Kompetenzen – Erkenntnisgewinnung','Die Schülerinnen und Schüler können',[['chemische Fragestellungen erkennen',[[1,'chemische Phänomene erkennen, beobachten und beschreiben'],[2,'Fragestellungen, gegebenenfalls mit Hilfsmitteln, erschließen']]],['Modelle einsetzen',[[10,'Modelle und Simulationen nutzen, um sich naturwissenschaftliche Sachverhalte zu erschließen']]]],6],
+ ['P','2.2 Kommunikation 4','Prozessbezogene Kompetenzen – Kommunikation','Die Schülerinnen und Schüler können',[['Informationen weitergeben',[[4,'chemische Sachverhalte unter Verwendung der Fachsprache und gegebenenfalls mithilfe von Modellen und Darstellungen beschreiben, veranschaulichen oder erklären']]]],7],
+ ['P','2.3 Bewertung 1','Prozessbezogene Kompetenzen – Bewertung','Die Schülerinnen und Schüler können',[['naturwissenschaftliche Aussagen treffen',[[1,'in lebensweltbezogenen Ereignissen chemische Sachverhalte erkennen']]]],8],
+ ['L','VB Alltagskonsum','Leitperspektive Verbraucherbildung (VB)','Der Verweis nennt den Themenbereich, an dem die Leitperspektive hier ansetzt:',[['',[['–','Alltagskonsum: Bezug zu Produkten und Stoffen des täglichen Lebens, die Schülerinnen und Schüler als Verbraucher nutzen und bewerten – hier z. B. Alkohole, Aldehyde und Carbonsäuren in Lebensmitteln und Haushalt.']]]],0]];
+const col={P:'#e07b00',L:'#2e8b57',F:'#c8212b'};
+$('#refs').innerHTML=RF.map((r,i)=>`<button type="button" class="ghost" data-rf="${i}" aria-pressed="false" style="color:var(--ink);border-color:${col[r[0]]}"><b style="background:${col[r[0]]};color:#fff;border-radius:4px;padding:0 6px;margin-right:6px">${r[0]}</b>${r[1]}</button>`).join('');
+const refBox=r=>`<div class="rb" style="--c:${col[r[0]]}"><h4>${r[0]} ${r[1]}</h4><div style="font-size:15px"><b>${r[2]}</b>${r[5]?` <span class="mut">(Bildungsplan V2, S. ${r[5]})</span>`:''}<br>${r[3]}</div>${r[4].map(([g,its])=>`${g?`<div class="grp">${g}</div>`:''}<ol>${its.map(([n,t])=>`<li><b>${n}${typeof n==='number'?'.':''}</b><span>${t}</span></li>`).join('')}</ol>`).join('')}</div>`;
+const showRef=ids=>{$('#refInfo').innerHTML=ids.map(i=>refBox(RF[i])).join('');$$('[data-rf]').forEach(b=>b.setAttribute('aria-pressed',ids.includes(+b.dataset.rf)))};
+$$('[data-rf]').forEach(b=>b.onclick=()=>showRef([+b.dataset.rf]));$('#refAll').onclick=()=>showRef(RF.map((_,i)=>i));
 
 
 /* ---------- Dokumente ---------- */
