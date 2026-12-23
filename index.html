@@ -283,7 +283,7 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
 </section>
 
 <style>
-.steps{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.stage .blk{cursor:pointer}#curriculum button:disabled{opacity:.4;cursor:default}
 .stage{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
 @media(max-width:700px){.stage{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);justify-self:center}}
 .blk{border-radius:12px;padding:16px 18px;transition:opacity .4s,transform .4s}.blk.hid{opacity:.12;transform:scale(.97)}
@@ -317,6 +317,7 @@ body.inking .inkcv{pointer-events:auto;cursor:crosshair}.pg>.inkcv{z-index:7}
     </div>
   </div>
   <p id="cCap" style="font-weight:600;margin-top:14px" aria-live="polite"></p>
+  <p style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="ghost" id="cPrev">← Zurück</button><button type="button" id="cNext">Weiter →</button></p>
 
   <h3>Worauf Sie beim Lesen des Bildungsplans achten</h3>
   <div class="lens" id="lens"></div>
@@ -530,9 +531,10 @@ $$('[data-l]').forEach(b=>b.onclick=()=>lp(+b.dataset.l));lp(0);
 /* Curriculum stepper */
 const CS=['Bildungsplan','Schulische Vorgaben','Fachschaft','Schulcurriculum'];
 const CC=['Der Bildungsplan bildet das Kerncurriculum: Kompetenzen, Leitperspektiven und Fachverweise.','Das Kerncurriculum füllt ca. ¾ der Unterrichtszeit; ca. ¼ bleibt für schulische Vorgaben.','Die Fachschaft entscheidet über Themenabfolge und Schwerpunkte.','Ergebnis: das Chemiecurriculum der Schule.'];
-$('#cSteps').innerHTML=CS.map((c,i)=>`<button type="button" class="ghost" data-c="${i+1}">${i+1}. ${c}</button>`).join('');
-const cs=n=>{$$('.stage .blk').forEach(b=>b.classList.toggle('hid',+b.dataset.s>n));$$('[data-c]').forEach(b=>b.classList.toggle('ghost',+b.dataset.c!==n));$('#cCap').textContent=CC[n-1]};
-$$('[data-c]').forEach(b=>b.onclick=()=>cs(+b.dataset.c));cs(1);
+$('#cSteps').innerHTML=CS.map((c,i)=>`<button type="button" class="ghost" data-step="${i+1}" aria-pressed="false">${i+1}. ${c}</button>`).join('');
+let cN=1;const cs=n=>{cN=Math.min(4,Math.max(1,n));$$('.stage .blk').forEach(b=>b.classList.toggle('hid',+b.dataset.s>cN));$$('[data-step]').forEach(b=>{const on=+b.dataset.step===cN;b.classList.toggle('ghost',!on);b.setAttribute('aria-pressed',on)});$('#cCap').textContent=CC[cN-1];$('#cPrev').disabled=cN===1;$('#cNext').disabled=cN===4};
+$$('[data-step]').forEach(b=>b.onclick=()=>cs(+b.dataset.step));$$('.stage .blk').forEach(b=>b.onclick=()=>cs(+b.dataset.s));
+$('#cPrev').onclick=()=>cs(cN-1);$('#cNext').onclick=()=>cs(cN+1);cs(1);
 const LE=[['Inhaltsbezogene Kompetenzen','Was sollen die Schüler:innen am Ende einer Doppelklassenstufe fachlich können? Operatoren wie „beschreiben“ oder „erklären“ zeigen das Anspruchsniveau.'],
 ['Bedeutung der Basiskonzepte','Die Basiskonzepte strukturieren die Inhalte und helfen, Wissen über Jahrgänge hinweg zu vernetzen.'],
 ['Spiralcurricularer Aufbau','Inhalte werden mehrfach aufgegriffen und auf höherem Niveau vertieft – prüfen Sie, was vorher schon da war.'],
